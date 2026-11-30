@@ -1,0 +1,1801 @@
+order_id,order_date,city,region,channel,category,product,units,unit_price,discount_pct,revenue,cost
+NC-00001,2025-04-01,Chennai,South,Online store,Beverages,Lemon Mint Cooler,6,60,15,306.00,144.00
+NC-00002,2025-04-01,Chennai,South,Marketplace,Snacks,Masala Peanuts,10,70,5,665.00,310.00
+NC-00003,2025-04-01,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),8,180,10,1296.00,648.00
+NC-00004,2025-04-01,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,2,60,10,108.00,48.00
+NC-00005,2025-04-02,Delhi,North,Marketplace,Beverages,Kokum Sherbet,9,75,20,540.00,270.00
+NC-00006,2025-04-02,Bhubaneswar,East,Online store,Snacks,Millet Chips,5,90,0,450.00,225.00
+NC-00007,2025-04-02,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,3,60,30,126.00,72.00
+NC-00008,2025-04-02,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,25,675.00,405.00
+NC-00009,2025-04-02,Pune,West,Retail partner,Snacks,Millet Chips,36,90,0,3240.00,1620.00
+NC-00010,2025-04-02,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00011,2025-04-03,Pune,West,Marketplace,Personal care,Neem Face Wash,3,220,30,462.00,231.00
+NC-00012,2025-04-03,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00013,2025-04-03,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,8,75,30,420.00,240.00
+NC-00014,2025-04-03,Chennai,South,Marketplace,Beverages,Kokum Sherbet,5,75,5,356.25,150.00
+NC-00015,2025-04-03,Chennai,South,Retail partner,Beverages,Kokum Sherbet,12,75,5,855.00,360.00
+NC-00016,2025-04-03,Pune,West,Marketplace,Personal care,Aloe Body Lotion,2,299,20,478.40,210.00
+NC-00017,2025-04-04,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,30,378.00,243.00
+NC-00018,2025-04-04,Bengaluru,South,Retail partner,Beverages,Kokum Sherbet,72,75,5,5130.00,2160.00
+NC-00019,2025-04-04,Pune,West,Online store,Snacks,Masala Peanuts,9,70,15,535.50,279.00
+NC-00020,2025-04-05,Chennai,South,Retail partner,Personal care,Aloe Body Lotion,24,299,10,6458.40,2520.00
+NC-00021,2025-04-05,Delhi,North,Online store,Personal care,Aloe Body Lotion,6,299,10,1614.60,630.00
+NC-00022,2025-04-05,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,5,60,25,225.00,120.00
+NC-00023,2025-04-05,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-00024,2025-04-06,Mumbai,West,Marketplace,Snacks,Masala Peanuts,6,70,20,336.00,186.00
+NC-00025,2025-04-06,Lucknow,North,Online store,Beverages,Kokum Sherbet,10,75,0,750.00,300.00
+NC-00026,2025-04-07,Chennai,South,Online store,Beverages,Lemon Mint Cooler,4,60,0,240.00,96.00
+NC-00027,2025-04-07,Mumbai,West,Retail partner,Snacks,Masala Peanuts,72,70,0,5040.00,2232.00
+NC-00028,2025-04-07,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,2,75,30,105.00,60.00
+NC-00029,2025-04-07,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00030,2025-04-07,Delhi,North,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00031,2025-04-08,Chennai,South,Marketplace,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-00032,2025-04-08,Pune,West,Online store,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-00033,2025-04-08,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,3,299,20,717.60,315.00
+NC-00034,2025-04-08,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,4,60,5,228.00,96.00
+NC-00035,2025-04-08,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,11,60,15,561.00,264.00
+NC-00036,2025-04-08,Mumbai,West,Online store,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-00037,2025-04-08,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00038,2025-04-08,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,4,60,5,228.00,96.00
+NC-00039,2025-04-08,Chennai,South,Retail partner,Personal care,Aloe Body Lotion,36,299,10,9687.60,3780.00
+NC-00040,2025-04-08,Pune,West,Online store,Personal care,Neem Face Wash,3,220,5,627.00,231.00
+NC-00041,2025-04-08,Delhi,North,Online store,Beverages,Lemon Mint Cooler,8,60,10,432.00,192.00
+NC-00042,2025-04-09,Delhi,North,Retail partner,Personal care,Aloe Body Lotion,96,299,5,27268.80,10080.00
+NC-00043,2025-04-09,Delhi,North,Retail partner,Beverages,Kokum Sherbet,84,75,5,5985.00,2520.00
+NC-00044,2025-04-09,Mumbai,West,Marketplace,Snacks,Millet Chips,5,90,20,360.00,225.00
+NC-00045,2025-04-09,Chennai,South,Marketplace,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-00046,2025-04-09,Bengaluru,South,Marketplace,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-00047,2025-04-10,Pune,West,Online store,Snacks,Roasted Makhana,3,120,15,306.00,162.00
+NC-00048,2025-04-10,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,25,810.00,486.00
+NC-00049,2025-04-10,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-00050,2025-04-10,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00051,2025-04-10,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),8,180,10,1296.00,648.00
+NC-00052,2025-04-10,Delhi,North,Marketplace,Personal care,Neem Face Wash,6,220,25,990.00,462.00
+NC-00053,2025-04-11,Chennai,South,Retail partner,Beverages,Kokum Sherbet,108,75,10,7290.00,3240.00
+NC-00054,2025-04-11,Chennai,South,Online store,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00055,2025-04-11,Pune,West,Marketplace,Personal care,Aloe Body Lotion,1,299,20,239.20,105.00
+NC-00056,2025-04-12,Delhi,North,Marketplace,Beverages,Kokum Sherbet,6,75,10,405.00,180.00
+NC-00057,2025-04-12,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,5,60,25,225.00,120.00
+NC-00058,2025-04-12,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,5,855.00,405.00
+NC-00059,2025-04-12,Mumbai,West,Marketplace,Snacks,Roasted Makhana,3,120,25,270.00,162.00
+NC-00060,2025-04-12,Delhi,North,Retail partner,Beverages,Kokum Sherbet,48,75,10,3240.00,1440.00
+NC-00061,2025-04-12,Mumbai,West,Online store,Snacks,Masala Peanuts,7,70,10,441.00,217.00
+NC-00062,2025-04-12,Lucknow,North,Online store,Snacks,Roasted Makhana,3,120,15,306.00,162.00
+NC-00063,2025-04-13,Delhi,North,Online store,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-00064,2025-04-13,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,30,84.00,48.00
+NC-00065,2025-04-13,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),1,180,10,162.00,81.00
+NC-00066,2025-04-13,Delhi,North,Retail partner,Snacks,Millet Chips,60,90,10,4860.00,2700.00
+NC-00067,2025-04-13,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,9,60,30,378.00,216.00
+NC-00068,2025-04-14,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,5,60,10,270.00,120.00
+NC-00069,2025-04-14,Bengaluru,South,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-00070,2025-04-15,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),1,180,30,126.00,81.00
+NC-00071,2025-04-15,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,5,60,15,255.00,120.00
+NC-00072,2025-04-15,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,5,1026.00,486.00
+NC-00073,2025-04-15,Lucknow,North,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-00074,2025-04-15,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-00075,2025-04-16,Chennai,South,Marketplace,Snacks,Masala Peanuts,6,70,30,294.00,186.00
+NC-00076,2025-04-16,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00077,2025-04-16,Kolkata,East,Marketplace,Snacks,Roasted Makhana,6,120,10,648.00,324.00
+NC-00078,2025-04-17,Lucknow,North,Marketplace,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-00079,2025-04-17,Chennai,South,Online store,Snacks,Masala Peanuts,1,70,10,63.00,31.00
+NC-00080,2025-04-17,Delhi,North,Online store,Beverages,Kokum Sherbet,4,75,0,300.00,120.00
+NC-00081,2025-04-17,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00082,2025-04-17,Mumbai,West,Online store,Personal care,Aloe Body Lotion,3,299,5,852.15,315.00
+NC-00083,2025-04-17,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,6,60,15,306.00,144.00
+NC-00084,2025-04-17,Mumbai,West,Retail partner,Personal care,Neem Face Wash,60,220,0,13200.00,4620.00
+NC-00085,2025-04-18,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,1,75,15,63.75,30.00
+NC-00086,2025-04-18,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-00087,2025-04-19,Pune,West,Online store,Personal care,Aloe Body Lotion,2,299,0,598.00,210.00
+NC-00088,2025-04-19,Delhi,North,Online store,Beverages,Kokum Sherbet,6,75,5,427.50,180.00
+NC-00089,2025-04-19,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-00090,2025-04-19,Chennai,South,Online store,Personal care,Aloe Body Lotion,5,299,5,1420.25,525.00
+NC-00091,2025-04-20,Delhi,North,Online store,Beverages,Lemon Mint Cooler,6,60,5,342.00,144.00
+NC-00092,2025-04-20,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-00093,2025-04-20,Delhi,North,Retail partner,Beverages,Kokum Sherbet,36,75,0,2700.00,1080.00
+NC-00094,2025-04-20,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,1,60,20,48.00,24.00
+NC-00095,2025-04-20,Kolkata,East,Marketplace,Snacks,Roasted Makhana,2,120,30,168.00,108.00
+NC-00096,2025-04-21,Pune,West,Marketplace,Personal care,Aloe Body Lotion,1,299,20,239.20,105.00
+NC-00097,2025-04-21,Kolkata,East,Online store,Personal care,Neem Face Wash,13,220,0,2860.00,1001.00
+NC-00098,2025-04-21,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,4,60,10,216.00,96.00
+NC-00099,2025-04-21,Mumbai,West,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-00100,2025-04-21,Delhi,North,Marketplace,Snacks,Roasted Makhana,3,120,30,252.00,162.00
+NC-00101,2025-04-21,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,2,70,0,140.00,62.00
+NC-00102,2025-04-21,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),11,180,0,1980.00,891.00
+NC-00103,2025-04-22,Chennai,South,Online store,Personal care,Neem Face Wash,5,220,15,935.00,385.00
+NC-00104,2025-04-22,Chennai,South,Marketplace,Beverages,Kokum Sherbet,2,75,15,127.50,60.00
+NC-00105,2025-04-22,Lucknow,North,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-00106,2025-04-22,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,7,60,25,315.00,168.00
+NC-00107,2025-04-22,Delhi,North,Online store,Beverages,Lemon Mint Cooler,4,60,10,216.00,96.00
+NC-00108,2025-04-22,Mumbai,West,Online store,Snacks,Millet Chips,3,90,0,270.00,135.00
+NC-00109,2025-04-23,Lucknow,North,Marketplace,Snacks,Millet Chips,7,90,25,472.50,315.00
+NC-00110,2025-04-23,Pune,West,Marketplace,Snacks,Masala Peanuts,2,70,25,105.00,62.00
+NC-00111,2025-04-23,Kolkata,East,Online store,Personal care,Aloe Body Lotion,10,299,5,2840.50,1050.00
+NC-00112,2025-04-23,Mumbai,West,Online store,Snacks,Roasted Makhana,5,120,0,600.00,270.00
+NC-00113,2025-04-24,Mumbai,West,Online store,Personal care,Aloe Body Lotion,1,299,10,269.10,105.00
+NC-00114,2025-04-24,Pune,West,Online store,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-00115,2025-04-24,Pune,West,Marketplace,Personal care,Aloe Body Lotion,3,299,20,717.60,315.00
+NC-00116,2025-04-24,Chennai,South,Marketplace,Beverages,Kokum Sherbet,5,75,30,262.50,150.00
+NC-00117,2025-04-24,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,30,299,0,8970.00,3150.00
+NC-00118,2025-04-24,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00119,2025-04-25,Mumbai,West,Online store,Snacks,Millet Chips,5,90,15,382.50,225.00
+NC-00120,2025-04-25,Bengaluru,South,Online store,Beverages,Kokum Sherbet,9,75,15,573.75,270.00
+NC-00121,2025-04-25,Lucknow,North,Online store,Snacks,Masala Peanuts,5,70,15,297.50,155.00
+NC-00122,2025-04-25,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00123,2025-04-25,Mumbai,West,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-00124,2025-04-26,Kolkata,East,Marketplace,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-00125,2025-04-26,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,30,504.00,324.00
+NC-00126,2025-04-26,Bengaluru,South,Online store,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-00127,2025-04-26,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,36,60,5,2052.00,864.00
+NC-00128,2025-04-26,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),1,180,15,153.00,81.00
+NC-00129,2025-04-26,Kolkata,East,Marketplace,Personal care,Neem Face Wash,3,220,20,528.00,231.00
+NC-00130,2025-04-27,Lucknow,North,Marketplace,Snacks,Roasted Makhana,6,120,10,648.00,324.00
+NC-00131,2025-04-27,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),9,180,5,1539.00,729.00
+NC-00132,2025-04-27,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,5,8208.00,3888.00
+NC-00133,2025-04-28,Delhi,North,Marketplace,Beverages,Kokum Sherbet,3,75,15,191.25,90.00
+NC-00134,2025-04-28,Delhi,North,Marketplace,Snacks,Roasted Makhana,5,120,10,540.00,270.00
+NC-00135,2025-04-28,Mumbai,West,Online store,Personal care,Aloe Body Lotion,4,299,0,1196.00,420.00
+NC-00136,2025-04-28,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-00137,2025-04-28,Lucknow,North,Marketplace,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-00138,2025-04-29,Bhubaneswar,East,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00139,2025-04-29,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-00140,2025-04-30,Chennai,South,Online store,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-00141,2025-04-30,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,96,75,5,6840.00,2880.00
+NC-00142,2025-04-30,Chennai,South,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-00143,2025-04-30,Mumbai,West,Marketplace,Snacks,Masala Peanuts,4,70,25,210.00,124.00
+NC-00144,2025-04-30,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-00145,2025-04-30,Kolkata,East,Online store,Personal care,Neem Face Wash,1,220,0,220.00,77.00
+NC-00146,2025-04-30,Pune,West,Online store,Personal care,Aloe Body Lotion,5,299,10,1345.50,525.00
+NC-00147,2025-04-30,Pune,West,Online store,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-00148,2025-04-30,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,4,60,0,240.00,96.00
+NC-00149,2025-05-01,Pune,West,Marketplace,Personal care,Aloe Body Lotion,1,299,25,224.25,105.00
+NC-00150,2025-05-01,Bengaluru,South,Online store,Personal care,Neem Face Wash,2,220,0,440.00,154.00
+NC-00151,2025-05-01,Mumbai,West,Online store,Beverages,Kokum Sherbet,7,75,10,472.50,210.00
+NC-00152,2025-05-01,Pune,West,Marketplace,Snacks,Millet Chips,5,90,10,405.00,225.00
+NC-00153,2025-05-02,Bengaluru,South,Online store,Snacks,Masala Peanuts,1,70,10,63.00,31.00
+NC-00154,2025-05-02,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,11,75,15,701.25,330.00
+NC-00155,2025-05-03,Pune,West,Marketplace,Snacks,Millet Chips,4,90,25,270.00,180.00
+NC-00156,2025-05-03,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,96,299,10,25833.60,10080.00
+NC-00157,2025-05-03,Delhi,North,Online store,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-00158,2025-05-03,Pune,West,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-00159,2025-05-03,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,5,299,20,1196.00,525.00
+NC-00160,2025-05-03,Bengaluru,South,Online store,Snacks,Roasted Makhana,3,120,15,306.00,162.00
+NC-00161,2025-05-04,Pune,West,Marketplace,Beverages,Kokum Sherbet,6,75,15,382.50,180.00
+NC-00162,2025-05-04,Lucknow,North,Marketplace,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00163,2025-05-04,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-00164,2025-05-05,Lucknow,North,Online store,Beverages,Kokum Sherbet,5,75,0,375.00,150.00
+NC-00165,2025-05-06,Bengaluru,South,Retail partner,Beverages,Ginger Lemon Tea (pack),12,180,0,2160.00,972.00
+NC-00166,2025-05-06,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,1,60,0,60.00,24.00
+NC-00167,2025-05-06,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-00168,2025-05-07,Bengaluru,South,Retail partner,Snacks,Millet Chips,36,90,0,3240.00,1620.00
+NC-00169,2025-05-07,Chennai,South,Marketplace,Beverages,Kokum Sherbet,13,75,30,682.50,390.00
+NC-00170,2025-05-07,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,2,75,10,135.00,60.00
+NC-00171,2025-05-07,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,24,75,5,1710.00,720.00
+NC-00172,2025-05-08,Kolkata,East,Online store,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-00173,2025-05-08,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,24,75,0,1800.00,720.00
+NC-00174,2025-05-08,Lucknow,North,Retail partner,Personal care,Neem Face Wash,30,220,10,5940.00,2310.00
+NC-00175,2025-05-09,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,5,1136.20,420.00
+NC-00176,2025-05-09,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,10,216.00,96.00
+NC-00177,2025-05-09,Chennai,South,Retail partner,Personal care,Neem Face Wash,36,220,0,7920.00,2772.00
+NC-00178,2025-05-09,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,7,60,15,357.00,168.00
+NC-00179,2025-05-09,Bengaluru,South,Marketplace,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-00180,2025-05-09,Kolkata,East,Marketplace,Snacks,Millet Chips,3,90,10,243.00,135.00
+NC-00181,2025-05-09,Kolkata,East,Marketplace,Personal care,Neem Face Wash,3,220,25,495.00,231.00
+NC-00182,2025-05-10,Delhi,North,Online store,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00183,2025-05-10,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,1,299,15,254.15,105.00
+NC-00184,2025-05-10,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,6,299,10,1614.60,630.00
+NC-00185,2025-05-10,Delhi,North,Retail partner,Beverages,Kokum Sherbet,18,75,5,1282.50,540.00
+NC-00186,2025-05-10,Pune,West,Retail partner,Snacks,Masala Peanuts,48,70,5,3192.00,1488.00
+NC-00187,2025-05-10,Pune,West,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-00188,2025-05-10,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-00189,2025-05-10,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-00190,2025-05-10,Bengaluru,South,Online store,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00191,2025-05-10,Chennai,South,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-00192,2025-05-10,Chennai,South,Online store,Snacks,Millet Chips,8,90,10,648.00,360.00
+NC-00193,2025-05-11,Delhi,North,Retail partner,Beverages,Kokum Sherbet,12,75,0,900.00,360.00
+NC-00194,2025-05-11,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,25,168.75,90.00
+NC-00195,2025-05-11,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,1,90,30,63.00,45.00
+NC-00196,2025-05-11,Chennai,South,Online store,Beverages,Kokum Sherbet,4,75,0,300.00,120.00
+NC-00197,2025-05-12,Delhi,North,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00198,2025-05-12,Delhi,North,Marketplace,Beverages,Kokum Sherbet,3,75,15,191.25,90.00
+NC-00199,2025-05-12,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,3,299,15,762.45,315.00
+NC-00200,2025-05-12,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,10,202.50,90.00
+NC-00201,2025-05-12,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,120,60,5,6840.00,2880.00
+NC-00202,2025-05-12,Pune,West,Online store,Beverages,Lemon Mint Cooler,7,60,0,420.00,168.00
+NC-00203,2025-05-12,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,8,60,15,408.00,192.00
+NC-00204,2025-05-12,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,10,60,5,570.00,240.00
+NC-00205,2025-05-13,Mumbai,West,Marketplace,Snacks,Roasted Makhana,12,120,15,1224.00,648.00
+NC-00206,2025-05-13,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,192,299,5,54537.60,20160.00
+NC-00207,2025-05-13,Lucknow,North,Online store,Personal care,Neem Face Wash,4,220,0,880.00,308.00
+NC-00208,2025-05-13,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,24,60,10,1296.00,576.00
+NC-00209,2025-05-13,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,6,60,5,342.00,144.00
+NC-00210,2025-05-14,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00211,2025-05-14,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-00212,2025-05-14,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,2,60,10,108.00,48.00
+NC-00213,2025-05-14,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),9,180,5,1539.00,729.00
+NC-00214,2025-05-14,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,18,75,10,1215.00,540.00
+NC-00215,2025-05-14,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,5,1026.00,486.00
+NC-00216,2025-05-14,Mumbai,West,Online store,Snacks,Roasted Makhana,8,120,0,960.00,432.00
+NC-00217,2025-05-15,Bengaluru,South,Online store,Beverages,Kokum Sherbet,5,75,0,375.00,150.00
+NC-00218,2025-05-15,Mumbai,West,Retail partner,Snacks,Roasted Makhana,60,120,10,6480.00,3240.00
+NC-00219,2025-05-15,Chennai,South,Online store,Snacks,Masala Peanuts,2,70,5,133.00,62.00
+NC-00220,2025-05-15,Kolkata,East,Marketplace,Snacks,Roasted Makhana,8,120,15,816.00,432.00
+NC-00221,2025-05-16,Pune,West,Online store,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00222,2025-05-16,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,10,3888.00,1944.00
+NC-00223,2025-05-16,Lucknow,North,Online store,Personal care,Aloe Body Lotion,1,299,0,299.00,105.00
+NC-00224,2025-05-17,Bengaluru,South,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-00225,2025-05-17,Mumbai,West,Marketplace,Snacks,Masala Peanuts,6,70,5,399.00,186.00
+NC-00226,2025-05-17,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,0,8640.00,3888.00
+NC-00227,2025-05-17,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),6,180,0,1080.00,486.00
+NC-00228,2025-05-17,Chennai,South,Online store,Personal care,Neem Face Wash,11,220,15,2057.00,847.00
+NC-00229,2025-05-17,Delhi,North,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-00230,2025-05-18,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-00231,2025-05-18,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00232,2025-05-18,Kolkata,East,Marketplace,Snacks,Millet Chips,5,90,15,382.50,225.00
+NC-00233,2025-05-18,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,1,75,25,56.25,30.00
+NC-00234,2025-05-18,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,6,60,15,306.00,144.00
+NC-00235,2025-05-19,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00236,2025-05-19,Delhi,North,Marketplace,Snacks,Masala Peanuts,2,70,25,105.00,62.00
+NC-00237,2025-05-19,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,8,75,10,540.00,240.00
+NC-00238,2025-05-19,Pune,West,Marketplace,Personal care,Neem Face Wash,2,220,30,308.00,154.00
+NC-00239,2025-05-19,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,192,60,5,10944.00,4608.00
+NC-00240,2025-05-20,Mumbai,West,Online store,Personal care,Aloe Body Lotion,1,299,10,269.10,105.00
+NC-00241,2025-05-20,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,8,220,20,1408.00,616.00
+NC-00242,2025-05-21,Chennai,South,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-00243,2025-05-21,Kolkata,East,Online store,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-00244,2025-05-21,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,84,60,10,4536.00,2016.00
+NC-00245,2025-05-21,Pune,West,Retail partner,Snacks,Roasted Makhana,96,120,0,11520.00,5184.00
+NC-00246,2025-05-21,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,15,612.00,324.00
+NC-00247,2025-05-21,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00248,2025-05-21,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00249,2025-05-22,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,48,75,5,3420.00,1440.00
+NC-00250,2025-05-22,Pune,West,Online store,Personal care,Neem Face Wash,4,220,5,836.00,308.00
+NC-00251,2025-05-23,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00252,2025-05-23,Pune,West,Online store,Beverages,Kokum Sherbet,6,75,5,427.50,180.00
+NC-00253,2025-05-23,Bengaluru,South,Marketplace,Snacks,Millet Chips,6,90,25,405.00,270.00
+NC-00254,2025-05-23,Bhubaneswar,East,Marketplace,Beverages,Kokum Sherbet,6,75,5,427.50,180.00
+NC-00255,2025-05-23,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,5,855.00,405.00
+NC-00256,2025-05-23,Delhi,North,Marketplace,Snacks,Roasted Makhana,5,120,10,540.00,270.00
+NC-00257,2025-05-23,Kolkata,East,Online store,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-00258,2025-05-23,Kolkata,East,Marketplace,Snacks,Masala Peanuts,5,70,25,262.50,155.00
+NC-00259,2025-05-23,Lucknow,North,Marketplace,Snacks,Roasted Makhana,5,120,5,570.00,270.00
+NC-00260,2025-05-23,Delhi,North,Online store,Personal care,Neem Face Wash,4,220,5,836.00,308.00
+NC-00261,2025-05-24,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-00262,2025-05-24,Delhi,North,Marketplace,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-00263,2025-05-24,Chennai,South,Marketplace,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-00264,2025-05-24,Mumbai,West,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-00265,2025-05-25,Delhi,North,Marketplace,Beverages,Kokum Sherbet,4,75,10,270.00,120.00
+NC-00266,2025-05-25,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-00267,2025-05-25,Pune,West,Online store,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-00268,2025-05-26,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,48,60,10,2592.00,1152.00
+NC-00269,2025-05-26,Mumbai,West,Online store,Snacks,Masala Peanuts,9,70,15,535.50,279.00
+NC-00270,2025-05-26,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,5,75,25,281.25,150.00
+NC-00271,2025-05-26,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,1,299,30,209.30,105.00
+NC-00272,2025-05-27,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,25,270.00,162.00
+NC-00273,2025-05-27,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-00274,2025-05-27,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,4,60,30,168.00,96.00
+NC-00275,2025-05-27,Pune,West,Online store,Beverages,Ginger Lemon Tea (pack),3,180,15,459.00,243.00
+NC-00276,2025-05-28,Kolkata,East,Online store,Beverages,Kokum Sherbet,6,75,15,382.50,180.00
+NC-00277,2025-05-28,Pune,West,Retail partner,Snacks,Millet Chips,12,90,0,1080.00,540.00
+NC-00278,2025-05-28,Pune,West,Online store,Beverages,Kokum Sherbet,6,75,0,450.00,180.00
+NC-00279,2025-05-28,Kolkata,East,Online store,Beverages,Kokum Sherbet,10,75,15,637.50,300.00
+NC-00280,2025-05-28,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,4,90,30,252.00,180.00
+NC-00281,2025-05-29,Mumbai,West,Online store,Personal care,Neem Face Wash,6,220,10,1188.00,462.00
+NC-00282,2025-05-29,Mumbai,West,Marketplace,Personal care,Neem Face Wash,9,220,30,1386.00,693.00
+NC-00283,2025-05-29,Bengaluru,South,Online store,Snacks,Roasted Makhana,16,120,15,1632.00,864.00
+NC-00284,2025-05-29,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,25,810.00,486.00
+NC-00285,2025-05-29,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-00286,2025-05-30,Pune,West,Marketplace,Personal care,Aloe Body Lotion,3,299,20,717.60,315.00
+NC-00287,2025-05-30,Pune,West,Retail partner,Snacks,Roasted Makhana,60,120,10,6480.00,3240.00
+NC-00288,2025-05-30,Pune,West,Online store,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-00289,2025-05-30,Mumbai,West,Marketplace,Personal care,Neem Face Wash,3,220,30,462.00,231.00
+NC-00290,2025-05-30,Delhi,North,Marketplace,Snacks,Roasted Makhana,1,120,25,90.00,54.00
+NC-00291,2025-05-30,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),10,180,20,1440.00,810.00
+NC-00292,2025-05-30,Chennai,South,Retail partner,Snacks,Millet Chips,48,90,0,4320.00,2160.00
+NC-00293,2025-05-31,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,1,60,5,57.00,24.00
+NC-00294,2025-05-31,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,30,882.00,567.00
+NC-00295,2025-05-31,Delhi,North,Marketplace,Snacks,Millet Chips,1,90,5,85.50,45.00
+NC-00296,2025-06-01,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,5,213.75,90.00
+NC-00297,2025-06-01,Mumbai,West,Retail partner,Snacks,Millet Chips,36,90,5,3078.00,1620.00
+NC-00298,2025-06-01,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,19,299,5,5396.95,1995.00
+NC-00299,2025-06-01,Delhi,North,Online store,Beverages,Lemon Mint Cooler,1,60,0,60.00,24.00
+NC-00300,2025-06-02,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-00301,2025-06-02,Bhubaneswar,East,Retail partner,Snacks,Masala Peanuts,60,70,5,3990.00,1860.00
+NC-00302,2025-06-02,Chennai,South,Marketplace,Beverages,Kokum Sherbet,3,75,15,191.25,90.00
+NC-00303,2025-06-02,Mumbai,West,Retail partner,Snacks,Millet Chips,168,90,0,15120.00,7560.00
+NC-00304,2025-06-02,Delhi,North,Marketplace,Beverages,Kokum Sherbet,2,75,15,127.50,60.00
+NC-00305,2025-06-02,Delhi,North,Marketplace,Beverages,Kokum Sherbet,2,75,20,120.00,60.00
+NC-00306,2025-06-02,Delhi,North,Online store,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-00307,2025-06-02,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,0,720.00,324.00
+NC-00308,2025-06-02,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,2,299,25,448.50,210.00
+NC-00309,2025-06-03,Lucknow,North,Online store,Personal care,Neem Face Wash,4,220,5,836.00,308.00
+NC-00310,2025-06-03,Chennai,South,Marketplace,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-00311,2025-06-03,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,0,4320.00,1944.00
+NC-00312,2025-06-03,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),18,180,10,2916.00,1458.00
+NC-00313,2025-06-04,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-00314,2025-06-04,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,36,220,10,7128.00,2772.00
+NC-00315,2025-06-04,Delhi,North,Marketplace,Snacks,Roasted Makhana,5,120,20,480.00,270.00
+NC-00316,2025-06-04,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,108,60,10,5832.00,2592.00
+NC-00317,2025-06-04,Mumbai,West,Marketplace,Personal care,Neem Face Wash,5,220,20,880.00,385.00
+NC-00318,2025-06-04,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-00319,2025-06-05,Bhubaneswar,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-00320,2025-06-05,Delhi,North,Online store,Snacks,Roasted Makhana,8,120,0,960.00,432.00
+NC-00321,2025-06-05,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,5,266.00,124.00
+NC-00322,2025-06-05,Delhi,North,Retail partner,Beverages,Kokum Sherbet,240,75,0,18000.00,7200.00
+NC-00323,2025-06-06,Bengaluru,South,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-00324,2025-06-06,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-00325,2025-06-06,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,5,70,5,332.50,155.00
+NC-00326,2025-06-06,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-00327,2025-06-06,Kolkata,East,Marketplace,Snacks,Masala Peanuts,4,70,5,266.00,124.00
+NC-00328,2025-06-06,Bengaluru,South,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-00329,2025-06-06,Kolkata,East,Online store,Personal care,Aloe Body Lotion,3,299,5,852.15,315.00
+NC-00330,2025-06-06,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
+NC-00331,2025-06-07,Mumbai,West,Marketplace,Personal care,Neem Face Wash,2,220,25,330.00,154.00
+NC-00332,2025-06-07,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,3,60,0,180.00,72.00
+NC-00333,2025-06-07,Chennai,South,Marketplace,Beverages,Kokum Sherbet,1,75,5,71.25,30.00
+NC-00334,2025-06-08,Pune,West,Marketplace,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-00335,2025-06-08,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,2,299,10,538.20,210.00
+NC-00336,2025-06-08,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),3,180,5,513.00,243.00
+NC-00337,2025-06-08,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,5,60,15,255.00,120.00
+NC-00338,2025-06-08,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,2,299,20,478.40,210.00
+NC-00339,2025-06-08,Lucknow,North,Marketplace,Personal care,Neem Face Wash,1,220,5,209.00,77.00
+NC-00340,2025-06-09,Kolkata,East,Online store,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-00341,2025-06-09,Bengaluru,South,Online store,Snacks,Millet Chips,3,90,0,270.00,135.00
+NC-00342,2025-06-09,Mumbai,West,Marketplace,Snacks,Millet Chips,12,90,15,918.00,540.00
+NC-00343,2025-06-09,Mumbai,West,Marketplace,Snacks,Masala Peanuts,6,70,20,336.00,186.00
+NC-00344,2025-06-09,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,10,162.00,72.00
+NC-00345,2025-06-09,Kolkata,East,Retail partner,Personal care,Aloe Body Lotion,30,299,5,8521.50,3150.00
+NC-00346,2025-06-09,Delhi,North,Online store,Beverages,Lemon Mint Cooler,2,60,0,120.00,48.00
+NC-00347,2025-06-09,Pune,West,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-00348,2025-06-09,Chennai,South,Online store,Personal care,Aloe Body Lotion,1,299,0,299.00,105.00
+NC-00349,2025-06-09,Bhubaneswar,East,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,10,7776.00,3888.00
+NC-00350,2025-06-10,Lucknow,North,Marketplace,Snacks,Millet Chips,6,90,5,513.00,270.00
+NC-00351,2025-06-10,Lucknow,North,Marketplace,Snacks,Roasted Makhana,11,120,10,1188.00,594.00
+NC-00352,2025-06-10,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-00353,2025-06-11,Lucknow,North,Retail partner,Snacks,Roasted Makhana,24,120,0,2880.00,1296.00
+NC-00354,2025-06-11,Mumbai,West,Marketplace,Snacks,Roasted Makhana,8,120,20,768.00,432.00
+NC-00355,2025-06-11,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-00356,2025-06-11,Delhi,North,Online store,Snacks,Roasted Makhana,6,120,5,684.00,324.00
+NC-00357,2025-06-11,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,120,60,5,6840.00,2880.00
+NC-00358,2025-06-11,Mumbai,West,Marketplace,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-00359,2025-06-11,Mumbai,West,Retail partner,Snacks,Masala Peanuts,24,70,10,1512.00,744.00
+NC-00360,2025-06-12,Lucknow,North,Online store,Snacks,Masala Peanuts,7,70,10,441.00,217.00
+NC-00361,2025-06-12,Kolkata,East,Online store,Snacks,Millet Chips,3,90,10,243.00,135.00
+NC-00362,2025-06-12,Delhi,North,Online store,Beverages,Kokum Sherbet,5,75,15,318.75,150.00
+NC-00363,2025-06-12,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,72,220,10,14256.00,5544.00
+NC-00364,2025-06-12,Bengaluru,South,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,5,8208.00,3888.00
+NC-00365,2025-06-13,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),1,180,25,135.00,81.00
+NC-00366,2025-06-13,Delhi,North,Retail partner,Snacks,Masala Peanuts,24,70,10,1512.00,744.00
+NC-00367,2025-06-14,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-00368,2025-06-14,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-00369,2025-06-14,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,25,810.00,486.00
+NC-00370,2025-06-14,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,48,120,10,5184.00,2592.00
+NC-00371,2025-06-14,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-00372,2025-06-14,Delhi,North,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00373,2025-06-14,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00374,2025-06-15,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-00375,2025-06-15,Bhubaneswar,East,Retail partner,Personal care,Aloe Body Lotion,24,299,0,7176.00,2520.00
+NC-00376,2025-06-15,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-00377,2025-06-15,Mumbai,West,Online store,Snacks,Roasted Makhana,3,120,0,360.00,162.00
+NC-00378,2025-06-16,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,11,120,5,1254.00,594.00
+NC-00379,2025-06-16,Kolkata,East,Marketplace,Snacks,Roasted Makhana,4,120,30,336.00,216.00
+NC-00380,2025-06-17,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00381,2025-06-17,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,30,837.20,420.00
+NC-00382,2025-06-17,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,4,60,5,228.00,96.00
+NC-00383,2025-06-17,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,4,120,20,384.00,216.00
+NC-00384,2025-06-18,Mumbai,West,Marketplace,Snacks,Roasted Makhana,6,120,20,576.00,324.00
+NC-00385,2025-06-18,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-00386,2025-06-18,Pune,West,Online store,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-00387,2025-06-18,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,6,299,5,1704.30,630.00
+NC-00388,2025-06-18,Kolkata,East,Online store,Snacks,Millet Chips,4,90,0,360.00,180.00
+NC-00389,2025-06-18,Lucknow,North,Retail partner,Beverages,Kokum Sherbet,18,75,5,1282.50,540.00
+NC-00390,2025-06-19,Mumbai,West,Marketplace,Snacks,Roasted Makhana,5,120,20,480.00,270.00
+NC-00391,2025-06-19,Kolkata,East,Marketplace,Personal care,Neem Face Wash,3,220,30,462.00,231.00
+NC-00392,2025-06-19,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,72,60,5,4104.00,1728.00
+NC-00393,2025-06-20,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,4,299,20,956.80,420.00
+NC-00394,2025-06-20,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,12,60,20,576.00,288.00
+NC-00395,2025-06-20,Delhi,North,Marketplace,Snacks,Masala Peanuts,1,70,5,66.50,31.00
+NC-00396,2025-06-20,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00397,2025-06-21,Delhi,North,Online store,Beverages,Lemon Mint Cooler,6,60,15,306.00,144.00
+NC-00398,2025-06-21,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-00399,2025-06-21,Kolkata,East,Marketplace,Snacks,Roasted Makhana,8,120,30,672.00,432.00
+NC-00400,2025-06-21,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),36,180,10,5832.00,2916.00
+NC-00401,2025-06-21,Mumbai,West,Online store,Snacks,Masala Peanuts,5,70,0,350.00,155.00
+NC-00402,2025-06-21,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,25,945.00,567.00
+NC-00403,2025-06-21,Chennai,South,Online store,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-00404,2025-06-22,Chennai,South,Marketplace,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-00405,2025-06-22,Kolkata,East,Retail partner,Snacks,Millet Chips,36,90,5,3078.00,1620.00
+NC-00406,2025-06-22,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-00407,2025-06-22,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-00408,2025-06-22,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00409,2025-06-23,Pune,West,Online store,Snacks,Masala Peanuts,11,70,0,770.00,341.00
+NC-00410,2025-06-23,Mumbai,West,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00411,2025-06-23,Lucknow,North,Retail partner,Personal care,Aloe Body Lotion,60,299,5,17043.00,6300.00
+NC-00412,2025-06-23,Chennai,South,Online store,Personal care,Aloe Body Lotion,8,299,10,2152.80,840.00
+NC-00413,2025-06-24,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,7,299,5,1988.35,735.00
+NC-00414,2025-06-24,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,5,855.00,405.00
+NC-00415,2025-06-24,Kolkata,East,Marketplace,Snacks,Roasted Makhana,6,120,10,648.00,324.00
+NC-00416,2025-06-24,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,2,75,30,105.00,60.00
+NC-00417,2025-06-24,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,144,60,10,7776.00,3456.00
+NC-00418,2025-06-24,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,36,75,10,2430.00,1080.00
+NC-00419,2025-06-24,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-00420,2025-06-25,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,25,810.00,486.00
+NC-00421,2025-06-25,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,5,75,15,318.75,150.00
+NC-00422,2025-06-25,Pune,West,Online store,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-00423,2025-06-25,Chennai,South,Online store,Snacks,Roasted Makhana,5,120,5,570.00,270.00
+NC-00424,2025-06-25,Delhi,North,Online store,Snacks,Roasted Makhana,2,120,0,240.00,108.00
+NC-00425,2025-06-25,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,7,299,15,1779.05,735.00
+NC-00426,2025-06-25,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00427,2025-06-25,Pune,West,Online store,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00428,2025-06-26,Delhi,North,Online store,Snacks,Roasted Makhana,6,120,15,612.00,324.00
+NC-00429,2025-06-26,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,48,60,10,2592.00,1152.00
+NC-00430,2025-06-26,Pune,West,Online store,Personal care,Neem Face Wash,6,220,15,1122.00,462.00
+NC-00431,2025-06-26,Pune,West,Retail partner,Personal care,Aloe Body Lotion,144,299,10,38750.40,15120.00
+NC-00432,2025-06-26,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-00433,2025-06-26,Mumbai,West,Online store,Snacks,Roasted Makhana,2,120,0,240.00,108.00
+NC-00434,2025-06-26,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00435,2025-06-26,Bengaluru,South,Online store,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-00436,2025-06-26,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-00437,2025-06-26,Kolkata,East,Marketplace,Snacks,Millet Chips,6,90,10,486.00,270.00
+NC-00438,2025-06-27,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-00439,2025-06-27,Pune,West,Marketplace,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
+NC-00440,2025-06-28,Chennai,South,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-00441,2025-06-28,Lucknow,North,Retail partner,Snacks,Millet Chips,36,90,10,2916.00,1620.00
+NC-00442,2025-06-28,Pune,West,Marketplace,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-00443,2025-06-28,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,24,60,10,1296.00,576.00
+NC-00444,2025-06-29,Kolkata,East,Retail partner,Personal care,Aloe Body Lotion,120,299,5,34086.00,12600.00
+NC-00445,2025-06-29,Mumbai,West,Online store,Personal care,Aloe Body Lotion,2,299,5,568.10,210.00
+NC-00446,2025-06-29,Lucknow,North,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-00447,2025-06-29,Delhi,North,Retail partner,Beverages,Kokum Sherbet,72,75,0,5400.00,2160.00
+NC-00448,2025-06-29,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,6,60,10,324.00,144.00
+NC-00449,2025-06-30,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,0,4320.00,1944.00
+NC-00450,2025-06-30,Chennai,South,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-00451,2025-06-30,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,5,70,15,297.50,155.00
+NC-00452,2025-06-30,Pune,West,Retail partner,Snacks,Masala Peanuts,36,70,5,2394.00,1116.00
+NC-00453,2025-06-30,Pune,West,Online store,Beverages,Ginger Lemon Tea (pack),4,180,15,612.00,324.00
+NC-00454,2025-06-30,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,0,8640.00,3888.00
+NC-00455,2025-06-30,Kolkata,East,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-00456,2025-06-30,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,0,900.00,405.00
+NC-00457,2025-07-01,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00458,2025-07-01,Delhi,North,Online store,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-00459,2025-07-01,Pune,West,Marketplace,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-00460,2025-07-01,Mumbai,West,Online store,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-00461,2025-07-01,Kolkata,East,Marketplace,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-00462,2025-07-01,Bengaluru,South,Online store,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-00463,2025-07-02,Lucknow,North,Online store,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-00464,2025-07-02,Mumbai,West,Marketplace,Snacks,Millet Chips,5,90,30,315.00,225.00
+NC-00465,2025-07-02,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,7,60,0,420.00,168.00
+NC-00466,2025-07-02,Chennai,South,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-00467,2025-07-02,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,12,299,5,3408.60,1260.00
+NC-00468,2025-07-02,Bhubaneswar,East,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00469,2025-07-02,Chennai,South,Online store,Beverages,Kokum Sherbet,3,75,15,191.25,90.00
+NC-00470,2025-07-03,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,1,60,20,48.00,24.00
+NC-00471,2025-07-03,Kolkata,East,Retail partner,Snacks,Masala Peanuts,72,70,10,4536.00,2232.00
+NC-00472,2025-07-03,Pune,West,Retail partner,Beverages,Kokum Sherbet,24,75,5,1710.00,720.00
+NC-00473,2025-07-03,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,72,60,5,4104.00,1728.00
+NC-00474,2025-07-04,Kolkata,East,Online store,Snacks,Masala Peanuts,11,70,15,654.50,341.00
+NC-00475,2025-07-04,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-00476,2025-07-05,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-00477,2025-07-05,Kolkata,East,Retail partner,Personal care,Neem Face Wash,120,220,0,26400.00,9240.00
+NC-00478,2025-07-05,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,2,60,0,120.00,48.00
+NC-00479,2025-07-05,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,5,70,5,332.50,155.00
+NC-00480,2025-07-05,Pune,West,Online store,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00481,2025-07-05,Mumbai,West,Marketplace,Snacks,Masala Peanuts,4,70,20,224.00,124.00
+NC-00482,2025-07-05,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-00483,2025-07-06,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00484,2025-07-06,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00485,2025-07-06,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-00486,2025-07-06,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-00487,2025-07-07,Chennai,South,Online store,Personal care,Aloe Body Lotion,13,299,10,3498.30,1365.00
+NC-00488,2025-07-07,Pune,West,Marketplace,Snacks,Masala Peanuts,3,70,30,147.00,93.00
+NC-00489,2025-07-07,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-00490,2025-07-07,Chennai,South,Retail partner,Personal care,Aloe Body Lotion,120,299,0,35880.00,12600.00
+NC-00491,2025-07-07,Chennai,South,Marketplace,Beverages,Kokum Sherbet,3,75,25,168.75,90.00
+NC-00492,2025-07-07,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00493,2025-07-07,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,96,75,5,6840.00,2880.00
+NC-00494,2025-07-08,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,30,168.00,108.00
+NC-00495,2025-07-08,Delhi,North,Marketplace,Snacks,Roasted Makhana,5,120,20,480.00,270.00
+NC-00496,2025-07-08,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,96,75,0,7200.00,2880.00
+NC-00497,2025-07-08,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,72,75,5,5130.00,2160.00
+NC-00498,2025-07-08,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,3,60,20,144.00,72.00
+NC-00499,2025-07-09,Chennai,South,Retail partner,Snacks,Millet Chips,48,90,0,4320.00,2160.00
+NC-00500,2025-07-09,Kolkata,East,Retail partner,Snacks,Masala Peanuts,84,70,0,5880.00,2604.00
+NC-00501,2025-07-09,Kolkata,East,Online store,Personal care,Neem Face Wash,5,220,0,1100.00,385.00
+NC-00502,2025-07-09,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00503,2025-07-10,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-00504,2025-07-10,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,7,60,20,336.00,168.00
+NC-00505,2025-07-10,Chennai,South,Online store,Snacks,Masala Peanuts,4,70,0,280.00,124.00
+NC-00506,2025-07-10,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-00507,2025-07-11,Chennai,South,Marketplace,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00508,2025-07-11,Lucknow,North,Retail partner,Snacks,Millet Chips,96,90,0,8640.00,4320.00
+NC-00509,2025-07-11,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-00510,2025-07-11,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,25,675.00,405.00
+NC-00511,2025-07-11,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-00512,2025-07-11,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,7,299,30,1465.10,735.00
+NC-00513,2025-07-12,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-00514,2025-07-13,Chennai,South,Marketplace,Snacks,Masala Peanuts,4,70,20,224.00,124.00
+NC-00515,2025-07-13,Chennai,South,Retail partner,Personal care,Neem Face Wash,72,220,5,15048.00,5544.00
+NC-00516,2025-07-13,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00517,2025-07-14,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-00518,2025-07-14,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,2,60,25,90.00,48.00
+NC-00519,2025-07-14,Delhi,North,Marketplace,Beverages,Kokum Sherbet,2,75,25,112.50,60.00
+NC-00520,2025-07-14,Delhi,North,Retail partner,Snacks,Millet Chips,12,90,5,1026.00,540.00
+NC-00521,2025-07-15,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-00522,2025-07-15,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,48,60,0,2880.00,1152.00
+NC-00523,2025-07-15,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,5,60,20,240.00,120.00
+NC-00524,2025-07-15,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,3,70,30,147.00,93.00
+NC-00525,2025-07-15,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-00526,2025-07-15,Delhi,North,Online store,Beverages,Kokum Sherbet,3,75,5,213.75,90.00
+NC-00527,2025-07-15,Kolkata,East,Online store,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-00528,2025-07-16,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),7,180,0,1260.00,567.00
+NC-00529,2025-07-16,Bengaluru,South,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00530,2025-07-16,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,20,432.00,243.00
+NC-00531,2025-07-17,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,1,299,25,224.25,105.00
+NC-00532,2025-07-17,Pune,West,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-00533,2025-07-17,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,30,336.00,216.00
+NC-00534,2025-07-17,Kolkata,East,Online store,Personal care,Neem Face Wash,6,220,0,1320.00,462.00
+NC-00535,2025-07-17,Lucknow,North,Retail partner,Snacks,Millet Chips,72,90,5,6156.00,3240.00
+NC-00536,2025-07-17,Kolkata,East,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-00537,2025-07-18,Bengaluru,South,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00538,2025-07-18,Chennai,South,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-00539,2025-07-19,Mumbai,West,Marketplace,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-00540,2025-07-19,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,6,60,20,288.00,144.00
+NC-00541,2025-07-19,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,25,540.00,324.00
+NC-00542,2025-07-19,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,20,192.00,96.00
+NC-00543,2025-07-19,Kolkata,East,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-00544,2025-07-20,Pune,West,Marketplace,Snacks,Millet Chips,6,90,15,459.00,270.00
+NC-00545,2025-07-20,Chennai,South,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-00546,2025-07-20,Pune,West,Online store,Beverages,Kokum Sherbet,8,75,10,540.00,240.00
+NC-00547,2025-07-21,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,3,299,5,852.15,315.00
+NC-00548,2025-07-21,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,24,60,5,1368.00,576.00
+NC-00549,2025-07-21,Lucknow,North,Online store,Personal care,Neem Face Wash,6,220,10,1188.00,462.00
+NC-00550,2025-07-21,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),360,180,5,61560.00,29160.00
+NC-00551,2025-07-21,Delhi,North,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-00552,2025-07-22,Chennai,South,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-00553,2025-07-22,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-00554,2025-07-22,Mumbai,West,Retail partner,Personal care,Neem Face Wash,24,220,5,5016.00,1848.00
+NC-00555,2025-07-22,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,60,75,5,4275.00,1800.00
+NC-00556,2025-07-22,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),10,180,25,1350.00,810.00
+NC-00557,2025-07-22,Chennai,South,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-00558,2025-07-23,Pune,West,Marketplace,Personal care,Aloe Body Lotion,2,299,5,568.10,210.00
+NC-00559,2025-07-23,Bengaluru,South,Online store,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-00560,2025-07-23,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,0,660.00,231.00
+NC-00561,2025-07-24,Kolkata,East,Online store,Snacks,Masala Peanuts,2,70,5,133.00,62.00
+NC-00562,2025-07-24,Chennai,South,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00563,2025-07-24,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00564,2025-07-24,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,30,378.00,243.00
+NC-00565,2025-07-24,Delhi,North,Marketplace,Snacks,Millet Chips,11,90,10,891.00,495.00
+NC-00566,2025-07-24,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-00567,2025-07-25,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,6,70,0,420.00,186.00
+NC-00568,2025-07-25,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-00569,2025-07-25,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00570,2025-07-25,Mumbai,West,Online store,Beverages,Kokum Sherbet,4,75,0,300.00,120.00
+NC-00571,2025-07-26,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,10,108.00,48.00
+NC-00572,2025-07-26,Mumbai,West,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-00573,2025-07-26,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,5,1026.00,486.00
+NC-00574,2025-07-26,Pune,West,Retail partner,Snacks,Millet Chips,24,90,5,2052.00,1080.00
+NC-00575,2025-07-26,Chennai,South,Marketplace,Personal care,Neem Face Wash,7,220,25,1155.00,539.00
+NC-00576,2025-07-27,Chennai,South,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-00577,2025-07-27,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,5,299,30,1046.50,525.00
+NC-00578,2025-07-27,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,30,630.00,405.00
+NC-00579,2025-07-27,Lucknow,North,Retail partner,Snacks,Masala Peanuts,48,70,10,3024.00,1488.00
+NC-00580,2025-07-27,Mumbai,West,Online store,Snacks,Masala Peanuts,6,70,10,378.00,186.00
+NC-00581,2025-07-27,Pune,West,Marketplace,Snacks,Millet Chips,4,90,30,252.00,180.00
+NC-00582,2025-07-28,Chennai,South,Retail partner,Snacks,Roasted Makhana,24,120,5,2736.00,1296.00
+NC-00583,2025-07-28,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-00584,2025-07-28,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-00585,2025-07-28,Chennai,South,Retail partner,Beverages,Ginger Lemon Tea (pack),72,180,5,12312.00,5832.00
+NC-00586,2025-07-28,Kolkata,East,Online store,Personal care,Aloe Body Lotion,6,299,10,1614.60,630.00
+NC-00587,2025-07-29,Delhi,North,Retail partner,Snacks,Millet Chips,90,90,5,7695.00,4050.00
+NC-00588,2025-07-29,Bengaluru,South,Retail partner,Beverages,Kokum Sherbet,156,75,0,11700.00,4680.00
+NC-00589,2025-07-29,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,20,1008.00,567.00
+NC-00590,2025-07-29,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-00591,2025-07-29,Mumbai,West,Marketplace,Snacks,Masala Peanuts,5,70,25,262.50,155.00
+NC-00592,2025-07-29,Lucknow,North,Marketplace,Snacks,Masala Peanuts,11,70,5,731.50,341.00
+NC-00593,2025-07-30,Pune,West,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00594,2025-07-30,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,20,720.00,405.00
+NC-00595,2025-07-30,Pune,West,Online store,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-00596,2025-07-30,Chennai,South,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-00597,2025-07-31,Bhubaneswar,East,Retail partner,Snacks,Masala Peanuts,36,70,0,2520.00,1116.00
+NC-00598,2025-07-31,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,48,220,10,9504.00,3696.00
+NC-00599,2025-07-31,Pune,West,Marketplace,Personal care,Neem Face Wash,4,220,25,660.00,308.00
+NC-00600,2025-07-31,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),8,180,5,1368.00,648.00
+NC-00601,2025-08-01,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,168,60,10,9072.00,4032.00
+NC-00602,2025-08-01,Delhi,North,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-00603,2025-08-01,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,8,120,5,912.00,432.00
+NC-00604,2025-08-02,Chennai,South,Marketplace,Snacks,Roasted Makhana,1,120,25,90.00,54.00
+NC-00605,2025-08-02,Kolkata,East,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-00606,2025-08-02,Mumbai,West,Online store,Snacks,Masala Peanuts,5,70,5,332.50,155.00
+NC-00607,2025-08-02,Delhi,North,Online store,Personal care,Aloe Body Lotion,6,299,10,1614.60,630.00
+NC-00608,2025-08-03,Kolkata,East,Marketplace,Snacks,Millet Chips,14,90,25,945.00,630.00
+NC-00609,2025-08-03,Delhi,North,Marketplace,Beverages,Kokum Sherbet,11,75,15,701.25,330.00
+NC-00610,2025-08-03,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-00611,2025-08-03,Pune,West,Marketplace,Personal care,Aloe Body Lotion,3,299,30,627.90,315.00
+NC-00612,2025-08-04,Chennai,South,Online store,Beverages,Kokum Sherbet,3,75,0,225.00,90.00
+NC-00613,2025-08-04,Bengaluru,South,Retail partner,Beverages,Kokum Sherbet,216,75,0,16200.00,6480.00
+NC-00614,2025-08-04,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00615,2025-08-04,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-00616,2025-08-04,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,6,60,5,342.00,144.00
+NC-00617,2025-08-04,Bhubaneswar,East,Online store,Personal care,Neem Face Wash,5,220,5,1045.00,385.00
+NC-00618,2025-08-04,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,60,120,10,6480.00,3240.00
+NC-00619,2025-08-04,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),1,180,5,171.00,81.00
+NC-00620,2025-08-04,Delhi,North,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-00621,2025-08-04,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,120,75,5,8550.00,3600.00
+NC-00622,2025-08-05,Pune,West,Online store,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-00623,2025-08-05,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00624,2025-08-05,Kolkata,East,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-00625,2025-08-05,Bhubaneswar,East,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-00626,2025-08-05,Mumbai,West,Marketplace,Personal care,Neem Face Wash,5,220,20,880.00,385.00
+NC-00627,2025-08-05,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,4,75,20,240.00,120.00
+NC-00628,2025-08-06,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,25,270.00,162.00
+NC-00629,2025-08-06,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,2,70,20,112.00,62.00
+NC-00630,2025-08-06,Delhi,North,Online store,Snacks,Roasted Makhana,12,120,5,1368.00,648.00
+NC-00631,2025-08-06,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-00632,2025-08-06,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,0,4320.00,1944.00
+NC-00633,2025-08-06,Pune,West,Online store,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00634,2025-08-07,Chennai,South,Online store,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-00635,2025-08-07,Kolkata,East,Online store,Snacks,Roasted Makhana,2,120,0,240.00,108.00
+NC-00636,2025-08-07,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,1,70,10,63.00,31.00
+NC-00637,2025-08-07,Mumbai,West,Retail partner,Snacks,Roasted Makhana,12,120,5,1368.00,648.00
+NC-00638,2025-08-07,Delhi,North,Online store,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-00639,2025-08-07,Bengaluru,South,Online store,Personal care,Neem Face Wash,4,220,0,880.00,308.00
+NC-00640,2025-08-08,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-00641,2025-08-08,Bengaluru,South,Online store,Beverages,Kokum Sherbet,3,75,0,225.00,90.00
+NC-00642,2025-08-08,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,12,299,5,3408.60,1260.00
+NC-00643,2025-08-08,Delhi,North,Online store,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-00644,2025-08-08,Bhubaneswar,East,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00645,2025-08-09,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-00646,2025-08-09,Bengaluru,South,Online store,Snacks,Masala Peanuts,4,70,0,280.00,124.00
+NC-00647,2025-08-09,Bhubaneswar,East,Online store,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00648,2025-08-09,Delhi,North,Online store,Personal care,Neem Face Wash,2,220,0,440.00,154.00
+NC-00649,2025-08-10,Mumbai,West,Marketplace,Personal care,Neem Face Wash,7,220,25,1155.00,539.00
+NC-00650,2025-08-10,Bengaluru,South,Marketplace,Snacks,Millet Chips,3,90,10,243.00,135.00
+NC-00651,2025-08-10,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,11,75,10,742.50,330.00
+NC-00652,2025-08-10,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,25,945.00,567.00
+NC-00653,2025-08-11,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),3,180,15,459.00,243.00
+NC-00654,2025-08-11,Delhi,North,Online store,Personal care,Aloe Body Lotion,1,299,10,269.10,105.00
+NC-00655,2025-08-12,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),3,180,5,513.00,243.00
+NC-00656,2025-08-12,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-00657,2025-08-12,Chennai,South,Online store,Beverages,Kokum Sherbet,7,75,10,472.50,210.00
+NC-00658,2025-08-12,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,15,1071.00,567.00
+NC-00659,2025-08-13,Bengaluru,South,Online store,Personal care,Neem Face Wash,5,220,5,1045.00,385.00
+NC-00660,2025-08-13,Lucknow,North,Online store,Beverages,Kokum Sherbet,3,75,0,225.00,90.00
+NC-00661,2025-08-13,Mumbai,West,Marketplace,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-00662,2025-08-13,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,2,60,20,96.00,48.00
+NC-00663,2025-08-13,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,6,120,30,504.00,324.00
+NC-00664,2025-08-13,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-00665,2025-08-13,Mumbai,West,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-00666,2025-08-14,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-00667,2025-08-14,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,1,299,0,299.00,105.00
+NC-00668,2025-08-14,Lucknow,North,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-00669,2025-08-14,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),8,180,10,1296.00,648.00
+NC-00670,2025-08-15,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-00671,2025-08-15,Bengaluru,South,Online store,Snacks,Roasted Makhana,19,120,10,2052.00,1026.00
+NC-00672,2025-08-15,Mumbai,West,Online store,Snacks,Roasted Makhana,6,120,15,612.00,324.00
+NC-00673,2025-08-15,Mumbai,West,Marketplace,Personal care,Neem Face Wash,3,220,5,627.00,231.00
+NC-00674,2025-08-15,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-00675,2025-08-15,Chennai,South,Retail partner,Snacks,Roasted Makhana,96,120,0,11520.00,5184.00
+NC-00676,2025-08-15,Kolkata,East,Online store,Snacks,Roasted Makhana,3,120,0,360.00,162.00
+NC-00677,2025-08-15,Lucknow,North,Marketplace,Snacks,Millet Chips,8,90,5,684.00,360.00
+NC-00678,2025-08-15,Delhi,North,Online store,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00679,2025-08-16,Kolkata,East,Online store,Snacks,Masala Peanuts,9,70,10,567.00,279.00
+NC-00680,2025-08-16,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,2,75,10,135.00,60.00
+NC-00681,2025-08-16,Mumbai,West,Marketplace,Snacks,Millet Chips,6,90,10,486.00,270.00
+NC-00682,2025-08-16,Kolkata,East,Retail partner,Snacks,Masala Peanuts,48,70,10,3024.00,1488.00
+NC-00683,2025-08-16,Kolkata,East,Online store,Snacks,Masala Peanuts,8,70,5,532.00,248.00
+NC-00684,2025-08-16,Mumbai,West,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-00685,2025-08-16,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,30,220,10,5940.00,2310.00
+NC-00686,2025-08-16,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,36,60,5,2052.00,864.00
+NC-00687,2025-08-16,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,6,299,30,1255.80,630.00
+NC-00688,2025-08-16,Delhi,North,Retail partner,Snacks,Masala Peanuts,120,70,10,7560.00,3720.00
+NC-00689,2025-08-17,Lucknow,North,Retail partner,Beverages,Kokum Sherbet,96,75,0,7200.00,2880.00
+NC-00690,2025-08-17,Mumbai,West,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-00691,2025-08-18,Delhi,North,Online store,Beverages,Kokum Sherbet,1,75,0,75.00,30.00
+NC-00692,2025-08-18,Chennai,South,Online store,Beverages,Kokum Sherbet,3,75,0,225.00,90.00
+NC-00693,2025-08-19,Mumbai,West,Marketplace,Personal care,Neem Face Wash,1,220,30,154.00,77.00
+NC-00694,2025-08-19,Bengaluru,South,Online store,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-00695,2025-08-19,Chennai,South,Marketplace,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-00696,2025-08-19,Mumbai,West,Marketplace,Personal care,Neem Face Wash,8,220,30,1232.00,616.00
+NC-00697,2025-08-19,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,30,84.00,48.00
+NC-00698,2025-08-19,Kolkata,East,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00699,2025-08-19,Mumbai,West,Retail partner,Snacks,Millet Chips,72,90,5,6156.00,3240.00
+NC-00700,2025-08-19,Chennai,South,Retail partner,Snacks,Masala Peanuts,96,70,5,6384.00,2976.00
+NC-00701,2025-08-20,Bengaluru,South,Retail partner,Beverages,Ginger Lemon Tea (pack),288,180,5,49248.00,23328.00
+NC-00702,2025-08-20,Pune,West,Online store,Beverages,Kokum Sherbet,9,75,5,641.25,270.00
+NC-00703,2025-08-20,Lucknow,North,Marketplace,Personal care,Neem Face Wash,7,220,25,1155.00,539.00
+NC-00704,2025-08-20,Bhubaneswar,East,Retail partner,Snacks,Millet Chips,36,90,5,3078.00,1620.00
+NC-00705,2025-08-20,Delhi,North,Retail partner,Personal care,Aloe Body Lotion,72,299,5,20451.60,7560.00
+NC-00706,2025-08-20,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,25,270.00,162.00
+NC-00707,2025-08-21,Lucknow,North,Online store,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-00708,2025-08-21,Lucknow,North,Online store,Snacks,Masala Peanuts,4,70,0,280.00,124.00
+NC-00709,2025-08-21,Bhubaneswar,East,Retail partner,Snacks,Millet Chips,48,90,5,4104.00,2160.00
+NC-00710,2025-08-21,Delhi,North,Retail partner,Snacks,Masala Peanuts,72,70,10,4536.00,2232.00
+NC-00711,2025-08-21,Bengaluru,South,Retail partner,Beverages,Kokum Sherbet,240,75,0,18000.00,7200.00
+NC-00712,2025-08-21,Mumbai,West,Online store,Snacks,Millet Chips,6,90,5,513.00,270.00
+NC-00713,2025-08-21,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,6,120,0,720.00,324.00
+NC-00714,2025-08-22,Chennai,South,Marketplace,Snacks,Millet Chips,3,90,20,216.00,135.00
+NC-00715,2025-08-22,Pune,West,Marketplace,Personal care,Aloe Body Lotion,1,299,10,269.10,105.00
+NC-00716,2025-08-22,Mumbai,West,Online store,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-00717,2025-08-22,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,36,60,10,1944.00,864.00
+NC-00718,2025-08-22,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-00719,2025-08-23,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,24,60,0,1440.00,576.00
+NC-00720,2025-08-23,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,3,70,30,147.00,93.00
+NC-00721,2025-08-23,Mumbai,West,Marketplace,Snacks,Roasted Makhana,3,120,30,252.00,162.00
+NC-00722,2025-08-23,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-00723,2025-08-24,Mumbai,West,Online store,Snacks,Roasted Makhana,9,120,5,1026.00,486.00
+NC-00724,2025-08-24,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00725,2025-08-24,Bengaluru,South,Retail partner,Snacks,Millet Chips,72,90,5,6156.00,3240.00
+NC-00726,2025-08-24,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,20,192.00,108.00
+NC-00727,2025-08-24,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,30,126.00,72.00
+NC-00728,2025-08-25,Mumbai,West,Online store,Snacks,Roasted Makhana,5,120,10,540.00,270.00
+NC-00729,2025-08-25,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00730,2025-08-25,Mumbai,West,Online store,Snacks,Roasted Makhana,7,120,15,714.00,378.00
+NC-00731,2025-08-25,Mumbai,West,Retail partner,Snacks,Millet Chips,72,90,0,6480.00,3240.00
+NC-00732,2025-08-26,Chennai,South,Online store,Beverages,Kokum Sherbet,1,75,5,71.25,30.00
+NC-00733,2025-08-26,Pune,West,Retail partner,Personal care,Aloe Body Lotion,72,299,10,19375.20,7560.00
+NC-00734,2025-08-26,Chennai,South,Online store,Beverages,Lemon Mint Cooler,4,60,5,228.00,96.00
+NC-00735,2025-08-26,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00736,2025-08-26,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,4,75,10,270.00,120.00
+NC-00737,2025-08-26,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-00738,2025-08-26,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-00739,2025-08-27,Kolkata,East,Retail partner,Snacks,Millet Chips,108,90,5,9234.00,4860.00
+NC-00740,2025-08-27,Bengaluru,South,Online store,Snacks,Masala Peanuts,7,70,15,416.50,217.00
+NC-00741,2025-08-27,Pune,West,Marketplace,Beverages,Kokum Sherbet,4,75,20,240.00,120.00
+NC-00742,2025-08-28,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-00743,2025-08-28,Mumbai,West,Marketplace,Snacks,Roasted Makhana,8,120,10,864.00,432.00
+NC-00744,2025-08-28,Pune,West,Online store,Beverages,Kokum Sherbet,6,75,15,382.50,180.00
+NC-00745,2025-08-29,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-00746,2025-08-29,Bengaluru,South,Online store,Snacks,Roasted Makhana,7,120,5,798.00,378.00
+NC-00747,2025-08-29,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,20,96.00,48.00
+NC-00748,2025-08-29,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,12,120,0,1440.00,648.00
+NC-00749,2025-08-29,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,2,299,25,448.50,210.00
+NC-00750,2025-08-29,Bhubaneswar,East,Retail partner,Snacks,Millet Chips,48,90,0,4320.00,2160.00
+NC-00751,2025-08-30,Chennai,South,Marketplace,Personal care,Aloe Body Lotion,5,299,5,1420.25,525.00
+NC-00752,2025-08-30,Bengaluru,South,Retail partner,Snacks,Millet Chips,120,90,5,10260.00,5400.00
+NC-00753,2025-08-30,Lucknow,North,Online store,Snacks,Masala Peanuts,4,70,0,280.00,124.00
+NC-00754,2025-08-31,Pune,West,Retail partner,Snacks,Millet Chips,18,90,5,1539.00,810.00
+NC-00755,2025-08-31,Chennai,South,Online store,Snacks,Roasted Makhana,5,120,10,540.00,270.00
+NC-00756,2025-08-31,Mumbai,West,Retail partner,Snacks,Roasted Makhana,60,120,0,7200.00,3240.00
+NC-00757,2025-08-31,Kolkata,East,Retail partner,Personal care,Neem Face Wash,24,220,10,4752.00,1848.00
+NC-00758,2025-08-31,Pune,West,Marketplace,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-00759,2025-08-31,Mumbai,West,Marketplace,Snacks,Millet Chips,6,90,20,432.00,270.00
+NC-00760,2025-09-01,Pune,West,Retail partner,Personal care,Neem Face Wash,42,220,0,9240.00,3234.00
+NC-00761,2025-09-01,Mumbai,West,Marketplace,Snacks,Millet Chips,10,90,15,765.00,450.00
+NC-00762,2025-09-02,Pune,West,Marketplace,Snacks,Roasted Makhana,3,120,25,270.00,162.00
+NC-00763,2025-09-02,Mumbai,West,Retail partner,Personal care,Neem Face Wash,36,220,0,7920.00,2772.00
+NC-00764,2025-09-02,Delhi,North,Marketplace,Personal care,Neem Face Wash,7,220,10,1386.00,539.00
+NC-00765,2025-09-02,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,20,192.00,96.00
+NC-00766,2025-09-02,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,20,432.00,243.00
+NC-00767,2025-09-02,Delhi,North,Marketplace,Snacks,Masala Peanuts,5,70,10,315.00,155.00
+NC-00768,2025-09-03,Pune,West,Online store,Beverages,Ginger Lemon Tea (pack),4,180,15,612.00,324.00
+NC-00769,2025-09-03,Lucknow,North,Retail partner,Snacks,Roasted Makhana,60,120,5,6840.00,3240.00
+NC-00770,2025-09-03,Chennai,South,Online store,Beverages,Kokum Sherbet,1,75,15,63.75,30.00
+NC-00771,2025-09-03,Mumbai,West,Retail partner,Snacks,Masala Peanuts,48,70,5,3192.00,1488.00
+NC-00772,2025-09-04,Pune,West,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,10,7776.00,3888.00
+NC-00773,2025-09-04,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-00774,2025-09-04,Mumbai,West,Online store,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-00775,2025-09-04,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,2,299,10,538.20,210.00
+NC-00776,2025-09-04,Delhi,North,Online store,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-00777,2025-09-04,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,168,220,10,33264.00,12936.00
+NC-00778,2025-09-04,Bhubaneswar,East,Retail partner,Snacks,Roasted Makhana,96,120,10,10368.00,5184.00
+NC-00779,2025-09-04,Delhi,North,Retail partner,Snacks,Roasted Makhana,84,120,5,9576.00,4536.00
+NC-00780,2025-09-04,Delhi,North,Retail partner,Personal care,Neem Face Wash,108,220,10,21384.00,8316.00
+NC-00781,2025-09-04,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,6,220,30,924.00,462.00
+NC-00782,2025-09-04,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,0,720.00,324.00
+NC-00783,2025-09-04,Bhubaneswar,East,Online store,Beverages,Ginger Lemon Tea (pack),4,180,0,720.00,324.00
+NC-00784,2025-09-05,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-00785,2025-09-05,Lucknow,North,Retail partner,Personal care,Neem Face Wash,36,220,0,7920.00,2772.00
+NC-00786,2025-09-05,Lucknow,North,Marketplace,Snacks,Roasted Makhana,6,120,10,648.00,324.00
+NC-00787,2025-09-05,Kolkata,East,Marketplace,Snacks,Roasted Makhana,3,120,25,270.00,162.00
+NC-00788,2025-09-05,Pune,West,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-00789,2025-09-05,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,25,157.50,93.00
+NC-00790,2025-09-06,Pune,West,Online store,Snacks,Masala Peanuts,3,70,15,178.50,93.00
+NC-00791,2025-09-06,Pune,West,Retail partner,Snacks,Roasted Makhana,24,120,5,2736.00,1296.00
+NC-00792,2025-09-06,Mumbai,West,Marketplace,Snacks,Millet Chips,6,90,5,513.00,270.00
+NC-00793,2025-09-07,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,3,70,20,168.00,93.00
+NC-00794,2025-09-07,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,48,75,0,3600.00,1440.00
+NC-00795,2025-09-07,Chennai,South,Marketplace,Snacks,Millet Chips,3,90,5,256.50,135.00
+NC-00796,2025-09-07,Pune,West,Retail partner,Snacks,Roasted Makhana,72,120,10,7776.00,3888.00
+NC-00797,2025-09-07,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,96,220,5,20064.00,7392.00
+NC-00798,2025-09-07,Delhi,North,Online store,Beverages,Lemon Mint Cooler,4,60,5,228.00,96.00
+NC-00799,2025-09-07,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,60,60,10,3240.00,1440.00
+NC-00800,2025-09-07,Bengaluru,South,Online store,Personal care,Neem Face Wash,5,220,5,1045.00,385.00
+NC-00801,2025-09-07,Delhi,North,Retail partner,Personal care,Neem Face Wash,24,220,0,5280.00,1848.00
+NC-00802,2025-09-07,Delhi,North,Online store,Snacks,Roasted Makhana,5,120,0,600.00,270.00
+NC-00803,2025-09-08,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,5,513.00,243.00
+NC-00804,2025-09-08,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,10,60,10,540.00,240.00
+NC-00805,2025-09-09,Lucknow,North,Marketplace,Personal care,Neem Face Wash,1,220,15,187.00,77.00
+NC-00806,2025-09-09,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,12,60,10,648.00,288.00
+NC-00807,2025-09-09,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,11,60,10,594.00,264.00
+NC-00808,2025-09-09,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00809,2025-09-09,Chennai,South,Online store,Beverages,Kokum Sherbet,3,75,15,191.25,90.00
+NC-00810,2025-09-09,Pune,West,Online store,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-00811,2025-09-09,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-00812,2025-09-09,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,2,75,15,127.50,60.00
+NC-00813,2025-09-09,Lucknow,North,Retail partner,Personal care,Neem Face Wash,96,220,0,21120.00,7392.00
+NC-00814,2025-09-10,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,25,540.00,324.00
+NC-00815,2025-09-10,Delhi,North,Online store,Snacks,Masala Peanuts,7,70,0,490.00,217.00
+NC-00816,2025-09-10,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,24,299,10,6458.40,2520.00
+NC-00817,2025-09-11,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),11,180,10,1782.00,891.00
+NC-00818,2025-09-11,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-00819,2025-09-12,Pune,West,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00820,2025-09-12,Mumbai,West,Marketplace,Snacks,Roasted Makhana,4,120,20,384.00,216.00
+NC-00821,2025-09-12,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,30,60,0,1800.00,720.00
+NC-00822,2025-09-12,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-00823,2025-09-12,Pune,West,Marketplace,Personal care,Neem Face Wash,8,220,10,1584.00,616.00
+NC-00824,2025-09-12,Pune,West,Online store,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
+NC-00825,2025-09-12,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,5,60,30,210.00,120.00
+NC-00826,2025-09-13,Bengaluru,South,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00827,2025-09-13,Bengaluru,South,Online store,Snacks,Roasted Makhana,2,120,0,240.00,108.00
+NC-00828,2025-09-13,Kolkata,East,Marketplace,Snacks,Masala Peanuts,2,70,15,119.00,62.00
+NC-00829,2025-09-13,Kolkata,East,Retail partner,Snacks,Millet Chips,144,90,10,11664.00,6480.00
+NC-00830,2025-09-13,Mumbai,West,Marketplace,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-00831,2025-09-13,Lucknow,North,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00832,2025-09-13,Bengaluru,South,Online store,Personal care,Neem Face Wash,3,220,5,627.00,231.00
+NC-00833,2025-09-14,Lucknow,North,Retail partner,Snacks,Masala Peanuts,30,70,10,1890.00,930.00
+NC-00834,2025-09-15,Lucknow,North,Marketplace,Snacks,Millet Chips,4,90,25,270.00,180.00
+NC-00835,2025-09-15,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,3,299,30,627.90,315.00
+NC-00836,2025-09-15,Lucknow,North,Online store,Snacks,Masala Peanuts,5,70,10,315.00,155.00
+NC-00837,2025-09-15,Lucknow,North,Retail partner,Snacks,Roasted Makhana,48,120,0,5760.00,2592.00
+NC-00838,2025-09-15,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-00839,2025-09-15,Chennai,South,Online store,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-00840,2025-09-15,Lucknow,North,Online store,Personal care,Aloe Body Lotion,3,299,0,897.00,315.00
+NC-00841,2025-09-15,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,6,299,30,1255.80,630.00
+NC-00842,2025-09-16,Pune,West,Online store,Personal care,Neem Face Wash,10,220,5,2090.00,770.00
+NC-00843,2025-09-16,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,60,220,5,12540.00,4620.00
+NC-00844,2025-09-16,Delhi,North,Online store,Snacks,Masala Peanuts,2,70,0,140.00,62.00
+NC-00845,2025-09-16,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,6,60,30,252.00,144.00
+NC-00846,2025-09-16,Chennai,South,Online store,Beverages,Kokum Sherbet,5,75,0,375.00,150.00
+NC-00847,2025-09-17,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,20,1008.00,567.00
+NC-00848,2025-09-17,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,72,60,10,3888.00,1728.00
+NC-00849,2025-09-17,Lucknow,North,Online store,Personal care,Neem Face Wash,2,220,0,440.00,154.00
+NC-00850,2025-09-17,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),3,180,5,513.00,243.00
+NC-00851,2025-09-17,Bhubaneswar,East,Marketplace,Beverages,Kokum Sherbet,2,75,20,120.00,60.00
+NC-00852,2025-09-18,Delhi,North,Marketplace,Snacks,Millet Chips,4,90,20,288.00,180.00
+NC-00853,2025-09-18,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,7,299,25,1569.75,735.00
+NC-00854,2025-09-18,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00855,2025-09-19,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-00856,2025-09-19,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-00857,2025-09-19,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),1,180,5,171.00,81.00
+NC-00858,2025-09-20,Lucknow,North,Online store,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-00859,2025-09-20,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,3,60,25,135.00,72.00
+NC-00860,2025-09-20,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,5,8208.00,3888.00
+NC-00861,2025-09-20,Pune,West,Online store,Beverages,Kokum Sherbet,5,75,5,356.25,150.00
+NC-00862,2025-09-20,Delhi,North,Online store,Beverages,Lemon Mint Cooler,7,60,15,357.00,168.00
+NC-00863,2025-09-20,Kolkata,East,Online store,Personal care,Neem Face Wash,6,220,10,1188.00,462.00
+NC-00864,2025-09-20,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,6,60,25,270.00,144.00
+NC-00865,2025-09-21,Pune,West,Retail partner,Personal care,Aloe Body Lotion,24,299,0,7176.00,2520.00
+NC-00866,2025-09-21,Pune,West,Marketplace,Snacks,Masala Peanuts,9,70,15,535.50,279.00
+NC-00867,2025-09-21,Bengaluru,South,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-00868,2025-09-21,Delhi,North,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-00869,2025-09-21,Mumbai,West,Online store,Snacks,Roasted Makhana,8,120,5,912.00,432.00
+NC-00870,2025-09-22,Lucknow,North,Online store,Snacks,Millet Chips,3,90,0,270.00,135.00
+NC-00871,2025-09-22,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,7,70,30,343.00,217.00
+NC-00872,2025-09-22,Chennai,South,Marketplace,Snacks,Roasted Makhana,2,120,20,192.00,108.00
+NC-00873,2025-09-23,Lucknow,North,Retail partner,Personal care,Aloe Body Lotion,72,299,10,19375.20,7560.00
+NC-00874,2025-09-23,Chennai,South,Online store,Snacks,Roasted Makhana,1,120,0,120.00,54.00
+NC-00875,2025-09-23,Lucknow,North,Marketplace,Snacks,Masala Peanuts,5,70,25,262.50,155.00
+NC-00876,2025-09-23,Pune,West,Online store,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-00877,2025-09-23,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-00878,2025-09-24,Lucknow,North,Marketplace,Snacks,Roasted Makhana,4,120,25,360.00,216.00
+NC-00879,2025-09-24,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,3,70,20,168.00,93.00
+NC-00880,2025-09-24,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,96,60,0,5760.00,2304.00
+NC-00881,2025-09-25,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-00882,2025-09-25,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,5,90,30,315.00,225.00
+NC-00883,2025-09-26,Delhi,North,Marketplace,Personal care,Neem Face Wash,4,220,30,616.00,308.00
+NC-00884,2025-09-26,Lucknow,North,Marketplace,Snacks,Millet Chips,5,90,25,337.50,225.00
+NC-00885,2025-09-26,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-00886,2025-09-26,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,8,299,30,1674.40,840.00
+NC-00887,2025-09-26,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,5,70,5,332.50,155.00
+NC-00888,2025-09-26,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,20,192.00,96.00
+NC-00889,2025-09-26,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,7,70,0,490.00,217.00
+NC-00890,2025-09-27,Pune,West,Marketplace,Personal care,Aloe Body Lotion,5,299,20,1196.00,525.00
+NC-00891,2025-09-27,Delhi,North,Marketplace,Personal care,Neem Face Wash,3,220,30,462.00,231.00
+NC-00892,2025-09-27,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,5,60,20,240.00,120.00
+NC-00893,2025-09-27,Kolkata,East,Retail partner,Snacks,Roasted Makhana,72,120,5,8208.00,3888.00
+NC-00894,2025-09-27,Delhi,North,Marketplace,Snacks,Millet Chips,5,90,25,337.50,225.00
+NC-00895,2025-09-27,Delhi,North,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-00896,2025-09-28,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-00897,2025-09-28,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,25,90.00,48.00
+NC-00898,2025-09-28,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,1,75,5,71.25,30.00
+NC-00899,2025-09-28,Kolkata,East,Retail partner,Snacks,Roasted Makhana,60,120,5,6840.00,3240.00
+NC-00900,2025-09-29,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,3,299,15,762.45,315.00
+NC-00901,2025-09-29,Lucknow,North,Online store,Personal care,Neem Face Wash,1,220,5,209.00,77.00
+NC-00902,2025-09-29,Chennai,South,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-00903,2025-09-29,Mumbai,West,Marketplace,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-00904,2025-09-29,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-00905,2025-09-29,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,2,60,0,120.00,48.00
+NC-00906,2025-09-30,Lucknow,North,Retail partner,Personal care,Aloe Body Lotion,72,299,5,20451.60,7560.00
+NC-00907,2025-09-30,Chennai,South,Marketplace,Snacks,Roasted Makhana,3,120,25,270.00,162.00
+NC-00908,2025-09-30,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,30,168.00,96.00
+NC-00909,2025-09-30,Delhi,North,Marketplace,Personal care,Neem Face Wash,9,220,20,1584.00,693.00
+NC-00910,2025-09-30,Chennai,South,Online store,Snacks,Masala Peanuts,10,70,0,700.00,310.00
+NC-00911,2025-10-01,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00912,2025-10-01,Mumbai,West,Marketplace,Snacks,Masala Peanuts,2,70,15,119.00,62.00
+NC-00913,2025-10-01,Mumbai,West,Marketplace,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-00914,2025-10-01,Pune,West,Retail partner,Beverages,Kokum Sherbet,30,75,10,2025.00,900.00
+NC-00915,2025-10-02,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,3,299,15,762.45,315.00
+NC-00916,2025-10-02,Bengaluru,South,Online store,Snacks,Roasted Makhana,6,120,5,684.00,324.00
+NC-00917,2025-10-02,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,15,918.00,486.00
+NC-00918,2025-10-02,Kolkata,East,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-00919,2025-10-02,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,48,60,10,2592.00,1152.00
+NC-00920,2025-10-02,Delhi,North,Retail partner,Beverages,Kokum Sherbet,12,75,0,900.00,360.00
+NC-00921,2025-10-03,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),1,180,0,180.00,81.00
+NC-00922,2025-10-03,Bengaluru,South,Online store,Snacks,Roasted Makhana,5,120,5,570.00,270.00
+NC-00923,2025-10-03,Mumbai,West,Online store,Snacks,Roasted Makhana,5,120,0,600.00,270.00
+NC-00924,2025-10-03,Kolkata,East,Online store,Snacks,Masala Peanuts,2,70,5,133.00,62.00
+NC-00925,2025-10-04,Bengaluru,South,Marketplace,Snacks,Millet Chips,1,90,10,81.00,45.00
+NC-00926,2025-10-04,Mumbai,West,Marketplace,Snacks,Masala Peanuts,3,70,25,157.50,93.00
+NC-00927,2025-10-04,Bengaluru,South,Online store,Snacks,Masala Peanuts,2,70,5,133.00,62.00
+NC-00928,2025-10-04,Bengaluru,South,Retail partner,Snacks,Masala Peanuts,180,70,0,12600.00,5580.00
+NC-00929,2025-10-04,Pune,West,Online store,Snacks,Millet Chips,5,90,0,450.00,225.00
+NC-00930,2025-10-04,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,82,299,10,22066.20,8610.00
+NC-00931,2025-10-04,Mumbai,West,Retail partner,Snacks,Roasted Makhana,30,120,5,3420.00,1620.00
+NC-00932,2025-10-05,Lucknow,North,Online store,Snacks,Millet Chips,3,90,5,256.50,135.00
+NC-00933,2025-10-05,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,60,299,5,17043.00,6300.00
+NC-00934,2025-10-05,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,15,306.00,162.00
+NC-00935,2025-10-05,Delhi,North,Retail partner,Snacks,Millet Chips,30,90,5,2565.00,1350.00
+NC-00936,2025-10-05,Kolkata,East,Marketplace,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-00937,2025-10-05,Kolkata,East,Marketplace,Snacks,Roasted Makhana,6,120,25,540.00,324.00
+NC-00938,2025-10-06,Chennai,South,Online store,Beverages,Kokum Sherbet,1,75,10,67.50,30.00
+NC-00939,2025-10-06,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,7,60,15,357.00,168.00
+NC-00940,2025-10-06,Pune,West,Marketplace,Personal care,Neem Face Wash,2,220,30,308.00,154.00
+NC-00941,2025-10-06,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,25,675.00,405.00
+NC-00942,2025-10-06,Chennai,South,Marketplace,Snacks,Roasted Makhana,4,120,30,336.00,216.00
+NC-00943,2025-10-06,Mumbai,West,Retail partner,Snacks,Roasted Makhana,96,120,5,10944.00,5184.00
+NC-00944,2025-10-06,Chennai,South,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-00945,2025-10-06,Chennai,South,Retail partner,Beverages,Ginger Lemon Tea (pack),180,180,10,29160.00,14580.00
+NC-00946,2025-10-07,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),8,180,5,1368.00,648.00
+NC-00947,2025-10-07,Pune,West,Retail partner,Personal care,Neem Face Wash,12,220,0,2640.00,924.00
+NC-00948,2025-10-08,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,5,75,25,281.25,150.00
+NC-00949,2025-10-08,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00950,2025-10-08,Pune,West,Marketplace,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-00951,2025-10-09,Pune,West,Online store,Snacks,Millet Chips,7,90,5,598.50,315.00
+NC-00952,2025-10-09,Kolkata,East,Marketplace,Snacks,Masala Peanuts,2,70,20,112.00,62.00
+NC-00953,2025-10-09,Mumbai,West,Online store,Personal care,Aloe Body Lotion,4,299,5,1136.20,420.00
+NC-00954,2025-10-09,Pune,West,Online store,Snacks,Masala Peanuts,5,70,0,350.00,155.00
+NC-00955,2025-10-09,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,60,60,0,3600.00,1440.00
+NC-00956,2025-10-10,Delhi,North,Marketplace,Snacks,Millet Chips,5,90,25,337.50,225.00
+NC-00957,2025-10-10,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,25,897.00,420.00
+NC-00958,2025-10-10,Mumbai,West,Marketplace,Snacks,Roasted Makhana,9,120,30,756.00,486.00
+NC-00959,2025-10-10,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,25,810.00,486.00
+NC-00960,2025-10-10,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,3,299,20,717.60,315.00
+NC-00961,2025-10-10,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-00962,2025-10-10,Mumbai,West,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-00963,2025-10-11,Delhi,North,Retail partner,Snacks,Millet Chips,48,90,0,4320.00,2160.00
+NC-00964,2025-10-11,Bengaluru,South,Online store,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-00965,2025-10-11,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,7,90,5,598.50,315.00
+NC-00966,2025-10-11,Pune,West,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-00967,2025-10-11,Chennai,South,Online store,Personal care,Aloe Body Lotion,9,299,10,2421.90,945.00
+NC-00968,2025-10-12,Kolkata,East,Marketplace,Snacks,Millet Chips,4,90,20,288.00,180.00
+NC-00969,2025-10-12,Bengaluru,South,Marketplace,Snacks,Millet Chips,20,90,10,1620.00,900.00
+NC-00970,2025-10-12,Delhi,North,Marketplace,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-00971,2025-10-12,Lucknow,North,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-00972,2025-10-12,Kolkata,East,Retail partner,Snacks,Roasted Makhana,36,120,0,4320.00,1944.00
+NC-00973,2025-10-13,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,0,720.00,324.00
+NC-00974,2025-10-13,Pune,West,Online store,Personal care,Neem Face Wash,1,220,5,209.00,77.00
+NC-00975,2025-10-13,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,0,720.00,324.00
+NC-00976,2025-10-13,Chennai,South,Marketplace,Personal care,Neem Face Wash,5,220,5,1045.00,385.00
+NC-00977,2025-10-13,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),3,180,10,486.00,243.00
+NC-00978,2025-10-13,Pune,West,Marketplace,Snacks,Masala Peanuts,6,70,20,336.00,186.00
+NC-00979,2025-10-14,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-00980,2025-10-14,Bengaluru,South,Retail partner,Snacks,Millet Chips,45,90,5,3847.50,2025.00
+NC-00981,2025-10-14,Kolkata,East,Retail partner,Snacks,Millet Chips,18,90,10,1458.00,810.00
+NC-00982,2025-10-14,Lucknow,North,Retail partner,Personal care,Neem Face Wash,12,220,5,2508.00,924.00
+NC-00983,2025-10-15,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),6,180,0,1080.00,486.00
+NC-00984,2025-10-15,Delhi,North,Online store,Snacks,Masala Peanuts,1,70,10,63.00,31.00
+NC-00985,2025-10-15,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,1,299,20,239.20,105.00
+NC-00986,2025-10-15,Delhi,North,Retail partner,Snacks,Masala Peanuts,36,70,0,2520.00,1116.00
+NC-00987,2025-10-15,Delhi,North,Marketplace,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-00988,2025-10-15,Mumbai,West,Marketplace,Snacks,Masala Peanuts,5,70,15,297.50,155.00
+NC-00989,2025-10-15,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,6,120,25,540.00,324.00
+NC-00990,2025-10-15,Chennai,South,Retail partner,Personal care,Neem Face Wash,22,220,5,4598.00,1694.00
+NC-00991,2025-10-15,Bhubaneswar,East,Online store,Beverages,Ginger Lemon Tea (pack),1,180,0,180.00,81.00
+NC-00992,2025-10-15,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,4,90,25,270.00,180.00
+NC-00993,2025-10-16,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,150,120,5,17100.00,8100.00
+NC-00994,2025-10-16,Lucknow,North,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-00995,2025-10-17,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-00996,2025-10-17,Bengaluru,South,Online store,Snacks,Masala Peanuts,6,70,10,378.00,186.00
+NC-00997,2025-10-17,Mumbai,West,Marketplace,Snacks,Millet Chips,5,90,20,360.00,225.00
+NC-00998,2025-10-17,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-00999,2025-10-17,Pune,West,Marketplace,Snacks,Millet Chips,3,90,10,243.00,135.00
+NC-01000,2025-10-17,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-01001,2025-10-17,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,7,299,30,1465.10,735.00
+NC-01002,2025-10-18,Delhi,North,Online store,Snacks,Millet Chips,5,90,0,450.00,225.00
+NC-01003,2025-10-18,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-01004,2025-10-18,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,1,60,5,57.00,24.00
+NC-01005,2025-10-18,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01006,2025-10-18,Pune,West,Marketplace,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-01007,2025-10-18,Bengaluru,South,Online store,Personal care,Neem Face Wash,5,220,0,1100.00,385.00
+NC-01008,2025-10-18,Mumbai,West,Online store,Snacks,Masala Peanuts,1,70,0,70.00,31.00
+NC-01009,2025-10-18,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,25,210.00,124.00
+NC-01010,2025-10-19,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,6,120,25,540.00,324.00
+NC-01011,2025-10-19,Pune,West,Marketplace,Beverages,Kokum Sherbet,1,75,25,56.25,30.00
+NC-01012,2025-10-19,Mumbai,West,Marketplace,Snacks,Roasted Makhana,7,120,25,630.00,378.00
+NC-01013,2025-10-19,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,20,432.00,243.00
+NC-01014,2025-10-20,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-01015,2025-10-20,Delhi,North,Retail partner,Snacks,Millet Chips,24,90,5,2052.00,1080.00
+NC-01016,2025-10-20,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,20,956.80,420.00
+NC-01017,2025-10-20,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,10,216.00,96.00
+NC-01018,2025-10-20,Kolkata,East,Online store,Snacks,Millet Chips,6,90,0,540.00,270.00
+NC-01019,2025-10-21,Lucknow,North,Retail partner,Snacks,Roasted Makhana,24,120,5,2736.00,1296.00
+NC-01020,2025-10-21,Pune,West,Marketplace,Snacks,Millet Chips,5,90,20,360.00,225.00
+NC-01021,2025-10-21,Lucknow,North,Marketplace,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01022,2025-10-21,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,5,1136.20,420.00
+NC-01023,2025-10-21,Chennai,South,Marketplace,Snacks,Masala Peanuts,5,70,10,315.00,155.00
+NC-01024,2025-10-22,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,3,70,20,168.00,93.00
+NC-01025,2025-10-22,Pune,West,Marketplace,Snacks,Masala Peanuts,6,70,30,294.00,186.00
+NC-01026,2025-10-22,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,15,306.00,162.00
+NC-01027,2025-10-22,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),12,180,10,1944.00,972.00
+NC-01028,2025-10-22,Bhubaneswar,East,Retail partner,Personal care,Aloe Body Lotion,18,299,10,4843.80,1890.00
+NC-01029,2025-10-23,Mumbai,West,Marketplace,Personal care,Neem Face Wash,6,220,15,1122.00,462.00
+NC-01030,2025-10-23,Pune,West,Marketplace,Personal care,Neem Face Wash,4,220,20,704.00,308.00
+NC-01031,2025-10-23,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,1,60,20,48.00,24.00
+NC-01032,2025-10-23,Bhubaneswar,East,Retail partner,Personal care,Aloe Body Lotion,36,299,5,10225.80,3780.00
+NC-01033,2025-10-23,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,3,60,15,153.00,72.00
+NC-01034,2025-10-24,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,12,299,5,3408.60,1260.00
+NC-01035,2025-10-24,Mumbai,West,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01036,2025-10-24,Mumbai,West,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-01037,2025-10-25,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,10,120,25,900.00,540.00
+NC-01038,2025-10-25,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-01039,2025-10-25,Lucknow,North,Marketplace,Snacks,Masala Peanuts,6,70,15,357.00,186.00
+NC-01040,2025-10-25,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-01041,2025-10-25,Bengaluru,South,Online store,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-01042,2025-10-26,Chennai,South,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-01043,2025-10-26,Kolkata,East,Retail partner,Snacks,Millet Chips,24,90,0,2160.00,1080.00
+NC-01044,2025-10-26,Delhi,North,Online store,Snacks,Masala Peanuts,7,70,15,416.50,217.00
+NC-01045,2025-10-27,Kolkata,East,Marketplace,Snacks,Masala Peanuts,8,70,20,448.00,248.00
+NC-01046,2025-10-27,Kolkata,East,Marketplace,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-01047,2025-10-27,Delhi,North,Marketplace,Snacks,Roasted Makhana,7,120,5,798.00,378.00
+NC-01048,2025-10-28,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01049,2025-10-28,Bhubaneswar,East,Retail partner,Beverages,Lemon Mint Cooler,36,60,5,2052.00,864.00
+NC-01050,2025-10-28,Pune,West,Retail partner,Snacks,Millet Chips,72,90,10,5832.00,3240.00
+NC-01051,2025-10-28,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,12,299,0,3588.00,1260.00
+NC-01052,2025-10-29,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01053,2025-10-29,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,5,299,5,1420.25,525.00
+NC-01054,2025-10-29,Chennai,South,Marketplace,Snacks,Masala Peanuts,2,70,20,112.00,62.00
+NC-01055,2025-10-29,Kolkata,East,Online store,Snacks,Masala Peanuts,1,70,0,70.00,31.00
+NC-01056,2025-10-29,Delhi,North,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-01057,2025-10-29,Chennai,South,Online store,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-01058,2025-10-30,Pune,West,Online store,Snacks,Roasted Makhana,7,120,10,756.00,378.00
+NC-01059,2025-10-30,Delhi,North,Retail partner,Personal care,Neem Face Wash,12,220,10,2376.00,924.00
+NC-01060,2025-10-30,Bengaluru,South,Online store,Beverages,Kokum Sherbet,5,75,0,375.00,150.00
+NC-01061,2025-10-30,Delhi,North,Online store,Snacks,Roasted Makhana,11,120,10,1188.00,594.00
+NC-01062,2025-10-30,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01063,2025-10-31,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-01064,2025-10-31,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,150,299,10,40365.00,15750.00
+NC-01065,2025-10-31,Chennai,South,Online store,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-01066,2025-10-31,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),72,180,5,12312.00,5832.00
+NC-01067,2025-10-31,Lucknow,North,Online store,Snacks,Masala Peanuts,3,70,15,178.50,93.00
+NC-01068,2025-11-01,Pune,West,Online store,Beverages,Kokum Sherbet,2,75,0,150.00,60.00
+NC-01069,2025-11-01,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-01070,2025-11-01,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,48,299,10,12916.80,5040.00
+NC-01071,2025-11-01,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01072,2025-11-01,Kolkata,East,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-01073,2025-11-01,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,120,220,10,23760.00,9240.00
+NC-01074,2025-11-01,Mumbai,West,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-01075,2025-11-02,Delhi,North,Online store,Snacks,Millet Chips,1,90,0,90.00,45.00
+NC-01076,2025-11-02,Chennai,South,Marketplace,Snacks,Roasted Makhana,6,120,20,576.00,324.00
+NC-01077,2025-11-02,Bhubaneswar,East,Retail partner,Snacks,Roasted Makhana,96,120,5,10944.00,5184.00
+NC-01078,2025-11-03,Mumbai,West,Marketplace,Snacks,Roasted Makhana,7,120,30,588.00,378.00
+NC-01079,2025-11-03,Lucknow,North,Retail partner,Personal care,Neem Face Wash,30,220,5,6270.00,2310.00
+NC-01080,2025-11-03,Pune,West,Online store,Snacks,Millet Chips,8,90,15,612.00,360.00
+NC-01081,2025-11-03,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,2,75,10,135.00,60.00
+NC-01082,2025-11-03,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-01083,2025-11-03,Pune,West,Marketplace,Personal care,Neem Face Wash,3,220,20,528.00,231.00
+NC-01084,2025-11-03,Chennai,South,Retail partner,Snacks,Masala Peanuts,210,70,10,13230.00,6510.00
+NC-01085,2025-11-03,Kolkata,East,Marketplace,Snacks,Millet Chips,5,90,30,315.00,225.00
+NC-01086,2025-11-04,Kolkata,East,Online store,Beverages,Kokum Sherbet,1,75,0,75.00,30.00
+NC-01087,2025-11-04,Lucknow,North,Online store,Snacks,Millet Chips,2,90,0,180.00,90.00
+NC-01088,2025-11-04,Chennai,South,Marketplace,Snacks,Millet Chips,9,90,5,769.50,405.00
+NC-01089,2025-11-04,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-01090,2025-11-04,Bengaluru,South,Online store,Personal care,Neem Face Wash,2,220,0,440.00,154.00
+NC-01091,2025-11-06,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-01092,2025-11-06,Pune,West,Online store,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-01093,2025-11-06,Delhi,North,Online store,Personal care,Aloe Body Lotion,5,299,0,1495.00,525.00
+NC-01094,2025-11-07,Lucknow,North,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-01095,2025-11-07,Bengaluru,South,Online store,Personal care,Neem Face Wash,4,220,5,836.00,308.00
+NC-01096,2025-11-07,Mumbai,West,Retail partner,Snacks,Roasted Makhana,48,120,10,5184.00,2592.00
+NC-01097,2025-11-07,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-01098,2025-11-07,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,5,60,15,255.00,120.00
+NC-01099,2025-11-08,Mumbai,West,Marketplace,Snacks,Millet Chips,1,90,30,63.00,45.00
+NC-01100,2025-11-08,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-01101,2025-11-08,Pune,West,Marketplace,Snacks,Roasted Makhana,8,120,10,864.00,432.00
+NC-01102,2025-11-08,Delhi,North,Retail partner,Beverages,Kokum Sherbet,72,75,0,5400.00,2160.00
+NC-01103,2025-11-08,Delhi,North,Marketplace,Personal care,Neem Face Wash,1,220,30,154.00,77.00
+NC-01104,2025-11-08,Chennai,South,Retail partner,Snacks,Roasted Makhana,60,120,5,6840.00,3240.00
+NC-01105,2025-11-09,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-01106,2025-11-09,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-01107,2025-11-10,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-01108,2025-11-10,Lucknow,North,Online store,Snacks,Masala Peanuts,5,70,15,297.50,155.00
+NC-01109,2025-11-10,Kolkata,East,Retail partner,Personal care,Aloe Body Lotion,72,299,5,20451.60,7560.00
+NC-01110,2025-11-10,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-01111,2025-11-10,Delhi,North,Online store,Snacks,Millet Chips,6,90,0,540.00,270.00
+NC-01112,2025-11-11,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,7,299,15,1779.05,735.00
+NC-01113,2025-11-11,Lucknow,North,Marketplace,Snacks,Millet Chips,9,90,25,607.50,405.00
+NC-01114,2025-11-11,Mumbai,West,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-01115,2025-11-12,Chennai,South,Marketplace,Snacks,Masala Peanuts,10,70,25,525.00,310.00
+NC-01116,2025-11-12,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-01117,2025-11-12,Delhi,North,Online store,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-01118,2025-11-12,Chennai,South,Marketplace,Beverages,Kokum Sherbet,8,75,15,510.00,240.00
+NC-01119,2025-11-12,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-01120,2025-11-13,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,8,60,30,336.00,192.00
+NC-01121,2025-11-13,Delhi,North,Online store,Snacks,Roasted Makhana,9,120,10,972.00,486.00
+NC-01122,2025-11-14,Bhubaneswar,East,Online store,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-01123,2025-11-14,Bengaluru,South,Online store,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-01124,2025-11-14,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-01125,2025-11-14,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,5,75,5,356.25,150.00
+NC-01126,2025-11-14,Lucknow,North,Marketplace,Snacks,Millet Chips,4,90,30,252.00,180.00
+NC-01127,2025-11-14,Chennai,South,Marketplace,Snacks,Masala Peanuts,5,70,25,262.50,155.00
+NC-01128,2025-11-15,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01129,2025-11-15,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,25,540.00,324.00
+NC-01130,2025-11-15,Lucknow,North,Retail partner,Snacks,Masala Peanuts,72,70,5,4788.00,2232.00
+NC-01131,2025-11-15,Delhi,North,Marketplace,Snacks,Millet Chips,5,90,20,360.00,225.00
+NC-01132,2025-11-15,Bhubaneswar,East,Retail partner,Snacks,Masala Peanuts,30,70,0,2100.00,930.00
+NC-01133,2025-11-15,Pune,West,Marketplace,Personal care,Neem Face Wash,4,220,15,748.00,308.00
+NC-01134,2025-11-15,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-01135,2025-11-15,Bengaluru,South,Online store,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-01136,2025-11-16,Bengaluru,South,Online store,Personal care,Neem Face Wash,8,220,5,1672.00,616.00
+NC-01137,2025-11-16,Lucknow,North,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-01138,2025-11-16,Delhi,North,Online store,Personal care,Neem Face Wash,4,220,15,748.00,308.00
+NC-01139,2025-11-16,Chennai,South,Retail partner,Snacks,Millet Chips,60,90,0,5400.00,2700.00
+NC-01140,2025-11-16,Chennai,South,Online store,Personal care,Aloe Body Lotion,5,299,10,1345.50,525.00
+NC-01141,2025-11-17,Lucknow,North,Marketplace,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-01142,2025-11-17,Chennai,South,Marketplace,Snacks,Masala Peanuts,4,70,5,266.00,124.00
+NC-01143,2025-11-17,Kolkata,East,Marketplace,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-01144,2025-11-17,Kolkata,East,Marketplace,Personal care,Neem Face Wash,7,220,15,1309.00,539.00
+NC-01145,2025-11-17,Kolkata,East,Online store,Snacks,Roasted Makhana,3,120,0,360.00,162.00
+NC-01146,2025-11-18,Chennai,South,Marketplace,Personal care,Neem Face Wash,10,220,5,2090.00,770.00
+NC-01147,2025-11-18,Lucknow,North,Marketplace,Personal care,Neem Face Wash,3,220,5,627.00,231.00
+NC-01148,2025-11-18,Mumbai,West,Retail partner,Snacks,Millet Chips,6,90,0,540.00,270.00
+NC-01149,2025-11-18,Lucknow,North,Online store,Personal care,Neem Face Wash,3,220,0,660.00,231.00
+NC-01150,2025-11-19,Pune,West,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-01151,2025-11-19,Mumbai,West,Retail partner,Snacks,Millet Chips,24,90,10,1944.00,1080.00
+NC-01152,2025-11-19,Delhi,North,Marketplace,Snacks,Masala Peanuts,5,70,10,315.00,155.00
+NC-01153,2025-11-19,Mumbai,West,Retail partner,Snacks,Masala Peanuts,48,70,0,3360.00,1488.00
+NC-01154,2025-11-20,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-01155,2025-11-20,Kolkata,East,Marketplace,Personal care,Neem Face Wash,1,220,20,176.00,77.00
+NC-01156,2025-11-20,Bhubaneswar,East,Online store,Personal care,Neem Face Wash,6,220,5,1254.00,462.00
+NC-01157,2025-11-20,Kolkata,East,Retail partner,Snacks,Masala Peanuts,96,70,0,6720.00,2976.00
+NC-01158,2025-11-21,Pune,West,Online store,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-01159,2025-11-21,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,60,75,10,4050.00,1800.00
+NC-01160,2025-11-21,Mumbai,West,Online store,Personal care,Neem Face Wash,5,220,15,935.00,385.00
+NC-01161,2025-11-21,Kolkata,East,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-01162,2025-11-22,Kolkata,East,Marketplace,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-01163,2025-11-22,Pune,West,Retail partner,Snacks,Millet Chips,18,90,5,1539.00,810.00
+NC-01164,2025-11-23,Pune,West,Marketplace,Snacks,Millet Chips,7,90,30,441.00,315.00
+NC-01165,2025-11-23,Lucknow,North,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-01166,2025-11-23,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,11,220,5,2299.00,847.00
+NC-01167,2025-11-23,Pune,West,Marketplace,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-01168,2025-11-23,Pune,West,Marketplace,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-01169,2025-11-23,Lucknow,North,Online store,Snacks,Millet Chips,4,90,15,306.00,180.00
+NC-01170,2025-11-23,Chennai,South,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-01171,2025-11-23,Chennai,South,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-01172,2025-11-23,Lucknow,North,Marketplace,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-01173,2025-11-24,Delhi,North,Online store,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-01174,2025-11-24,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),7,180,10,1134.00,567.00
+NC-01175,2025-11-25,Pune,West,Marketplace,Snacks,Masala Peanuts,3,70,30,147.00,93.00
+NC-01176,2025-11-25,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),7,180,5,1197.00,567.00
+NC-01177,2025-11-25,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,4,120,20,384.00,216.00
+NC-01178,2025-11-25,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,105,120,0,12600.00,5670.00
+NC-01179,2025-11-25,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,7,60,15,357.00,168.00
+NC-01180,2025-11-26,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,25,405.00,243.00
+NC-01181,2025-11-26,Pune,West,Retail partner,Snacks,Masala Peanuts,96,70,5,6384.00,2976.00
+NC-01182,2025-11-26,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,5,70,20,280.00,155.00
+NC-01183,2025-11-26,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,4,220,5,836.00,308.00
+NC-01184,2025-11-27,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),48,180,0,8640.00,3888.00
+NC-01185,2025-11-27,Bengaluru,South,Online store,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-01186,2025-11-27,Mumbai,West,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-01187,2025-11-28,Lucknow,North,Retail partner,Beverages,Lemon Mint Cooler,42,60,10,2268.00,1008.00
+NC-01188,2025-11-28,Mumbai,West,Retail partner,Snacks,Millet Chips,42,90,5,3591.00,1890.00
+NC-01189,2025-11-28,Mumbai,West,Retail partner,Snacks,Millet Chips,216,90,5,18468.00,9720.00
+NC-01190,2025-11-28,Lucknow,North,Marketplace,Snacks,Masala Peanuts,4,70,20,224.00,124.00
+NC-01191,2025-11-28,Pune,West,Retail partner,Snacks,Masala Peanuts,360,70,5,23940.00,11160.00
+NC-01192,2025-11-28,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),1,180,10,162.00,81.00
+NC-01193,2025-11-28,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,9,70,15,535.50,279.00
+NC-01194,2025-11-28,Bhubaneswar,East,Retail partner,Beverages,Lemon Mint Cooler,24,60,0,1440.00,576.00
+NC-01195,2025-11-28,Pune,West,Marketplace,Snacks,Masala Peanuts,1,70,30,49.00,31.00
+NC-01196,2025-11-28,Chennai,South,Marketplace,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-01197,2025-11-29,Pune,West,Retail partner,Beverages,Kokum Sherbet,24,75,10,1620.00,720.00
+NC-01198,2025-11-29,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,1,70,5,66.50,31.00
+NC-01199,2025-11-29,Pune,West,Marketplace,Snacks,Millet Chips,16,90,30,1008.00,720.00
+NC-01200,2025-11-29,Lucknow,North,Online store,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-01201,2025-11-29,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,14,60,30,588.00,336.00
+NC-01202,2025-11-29,Mumbai,West,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01203,2025-11-30,Bhubaneswar,East,Retail partner,Snacks,Roasted Makhana,48,120,10,5184.00,2592.00
+NC-01204,2025-11-30,Bhubaneswar,East,Retail partner,Beverages,Lemon Mint Cooler,24,60,5,1368.00,576.00
+NC-01205,2025-11-30,Delhi,North,Retail partner,Snacks,Millet Chips,48,90,5,4104.00,2160.00
+NC-01206,2025-11-30,Chennai,South,Online store,Snacks,Millet Chips,1,90,10,81.00,45.00
+NC-01207,2025-11-30,Delhi,North,Marketplace,Beverages,Kokum Sherbet,2,75,30,105.00,60.00
+NC-01208,2025-11-30,Kolkata,East,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01209,2025-11-30,Kolkata,East,Online store,Snacks,Roasted Makhana,12,120,0,1440.00,648.00
+NC-01210,2025-11-30,Bengaluru,South,Retail partner,Snacks,Millet Chips,75,90,10,6075.00,3375.00
+NC-01211,2025-11-30,Delhi,North,Marketplace,Personal care,Neem Face Wash,10,220,10,1980.00,770.00
+NC-01212,2025-12-01,Bengaluru,South,Online store,Snacks,Masala Peanuts,12,70,5,798.00,372.00
+NC-01213,2025-12-01,Bengaluru,South,Marketplace,Snacks,Millet Chips,1,90,15,76.50,45.00
+NC-01214,2025-12-01,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,2,299,25,448.50,210.00
+NC-01215,2025-12-01,Mumbai,West,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01216,2025-12-01,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,20,192.00,108.00
+NC-01217,2025-12-01,Chennai,South,Marketplace,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-01218,2025-12-01,Lucknow,North,Online store,Snacks,Masala Peanuts,5,70,0,350.00,155.00
+NC-01219,2025-12-02,Delhi,North,Retail partner,Snacks,Millet Chips,96,90,10,7776.00,4320.00
+NC-01220,2025-12-02,Pune,West,Online store,Snacks,Millet Chips,13,90,0,1170.00,585.00
+NC-01221,2025-12-02,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),2,180,5,342.00,162.00
+NC-01222,2025-12-02,Mumbai,West,Marketplace,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-01223,2025-12-02,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,510,299,5,144865.50,53550.00
+NC-01224,2025-12-03,Kolkata,East,Online store,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-01225,2025-12-03,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,3,299,30,627.90,315.00
+NC-01226,2025-12-04,Mumbai,West,Marketplace,Snacks,Roasted Makhana,6,120,30,504.00,324.00
+NC-01227,2025-12-04,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,84,60,10,4536.00,2016.00
+NC-01228,2025-12-04,Pune,West,Online store,Personal care,Aloe Body Lotion,1,299,0,299.00,105.00
+NC-01229,2025-12-04,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),5,180,0,900.00,405.00
+NC-01230,2025-12-04,Kolkata,East,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-01231,2025-12-05,Lucknow,North,Marketplace,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-01232,2025-12-05,Mumbai,West,Marketplace,Snacks,Masala Peanuts,2,70,25,105.00,62.00
+NC-01233,2025-12-05,Delhi,North,Retail partner,Snacks,Masala Peanuts,132,70,10,8316.00,4092.00
+NC-01234,2025-12-06,Mumbai,West,Marketplace,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-01235,2025-12-06,Kolkata,East,Marketplace,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01236,2025-12-06,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,36,60,10,1944.00,864.00
+NC-01237,2025-12-06,Bengaluru,South,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-01238,2025-12-06,Delhi,North,Marketplace,Personal care,Neem Face Wash,7,220,30,1078.00,539.00
+NC-01239,2025-12-06,Pune,West,Marketplace,Snacks,Millet Chips,11,90,10,891.00,495.00
+NC-01240,2025-12-06,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,3,60,10,162.00,72.00
+NC-01241,2025-12-07,Lucknow,North,Online store,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01242,2025-12-07,Kolkata,East,Online store,Snacks,Millet Chips,2,90,0,180.00,90.00
+NC-01243,2025-12-07,Lucknow,North,Online store,Personal care,Aloe Body Lotion,10,299,5,2840.50,1050.00
+NC-01244,2025-12-07,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,0,4320.00,1944.00
+NC-01245,2025-12-08,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,36,75,5,2565.00,1080.00
+NC-01246,2025-12-08,Delhi,North,Online store,Snacks,Roasted Makhana,5,120,5,570.00,270.00
+NC-01247,2025-12-08,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,36,75,5,2565.00,1080.00
+NC-01248,2025-12-08,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,5,1136.20,420.00
+NC-01249,2025-12-08,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,2,75,20,120.00,60.00
+NC-01250,2025-12-08,Mumbai,West,Marketplace,Snacks,Millet Chips,11,90,20,792.00,495.00
+NC-01251,2025-12-09,Delhi,North,Online store,Snacks,Roasted Makhana,5,120,15,510.00,270.00
+NC-01252,2025-12-09,Bengaluru,South,Online store,Snacks,Masala Peanuts,11,70,10,693.00,341.00
+NC-01253,2025-12-09,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01254,2025-12-09,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,6,75,30,315.00,180.00
+NC-01255,2025-12-09,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,11,299,30,2302.30,1155.00
+NC-01256,2025-12-10,Bhubaneswar,East,Marketplace,Beverages,Kokum Sherbet,4,75,20,240.00,120.00
+NC-01257,2025-12-10,Pune,West,Marketplace,Personal care,Neem Face Wash,2,220,20,352.00,154.00
+NC-01258,2025-12-10,Delhi,North,Marketplace,Beverages,Kokum Sherbet,6,75,5,427.50,180.00
+NC-01259,2025-12-11,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,4,299,20,956.80,420.00
+NC-01260,2025-12-11,Kolkata,East,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01261,2025-12-11,Bengaluru,South,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-01262,2025-12-11,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,48,60,10,2592.00,1152.00
+NC-01263,2025-12-11,Mumbai,West,Marketplace,Snacks,Masala Peanuts,9,70,25,472.50,279.00
+NC-01264,2025-12-11,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,10,3888.00,1944.00
+NC-01265,2025-12-12,Bengaluru,South,Marketplace,Snacks,Millet Chips,4,90,25,270.00,180.00
+NC-01266,2025-12-13,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,4,70,5,266.00,124.00
+NC-01267,2025-12-13,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-01268,2025-12-13,Chennai,South,Marketplace,Snacks,Roasted Makhana,10,120,10,1080.00,540.00
+NC-01269,2025-12-14,Bengaluru,South,Retail partner,Snacks,Millet Chips,60,90,10,4860.00,2700.00
+NC-01270,2025-12-14,Bengaluru,South,Online store,Snacks,Millet Chips,5,90,10,405.00,225.00
+NC-01271,2025-12-14,Delhi,North,Marketplace,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01272,2025-12-14,Chennai,South,Marketplace,Snacks,Millet Chips,8,90,30,504.00,360.00
+NC-01273,2025-12-15,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,8,70,5,532.00,248.00
+NC-01274,2025-12-15,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-01275,2025-12-15,Bengaluru,South,Retail partner,Snacks,Millet Chips,30,90,0,2700.00,1350.00
+NC-01276,2025-12-15,Chennai,South,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01277,2025-12-15,Mumbai,West,Online store,Snacks,Masala Peanuts,7,70,10,441.00,217.00
+NC-01278,2025-12-15,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-01279,2025-12-15,Kolkata,East,Marketplace,Snacks,Millet Chips,11,90,10,891.00,495.00
+NC-01280,2025-12-15,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,2,120,10,216.00,108.00
+NC-01281,2025-12-15,Kolkata,East,Retail partner,Personal care,Neem Face Wash,48,220,5,10032.00,3696.00
+NC-01282,2025-12-16,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,24,220,5,5016.00,1848.00
+NC-01283,2025-12-16,Lucknow,North,Online store,Snacks,Roasted Makhana,4,120,0,480.00,216.00
+NC-01284,2025-12-16,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,6,60,25,270.00,144.00
+NC-01285,2025-12-16,Delhi,North,Online store,Snacks,Masala Peanuts,15,70,5,997.50,465.00
+NC-01286,2025-12-16,Kolkata,East,Marketplace,Personal care,Neem Face Wash,4,220,30,616.00,308.00
+NC-01287,2025-12-16,Mumbai,West,Marketplace,Snacks,Millet Chips,4,90,15,306.00,180.00
+NC-01288,2025-12-16,Chennai,South,Marketplace,Snacks,Masala Peanuts,2,70,20,112.00,62.00
+NC-01289,2025-12-16,Kolkata,East,Online store,Personal care,Neem Face Wash,4,220,0,880.00,308.00
+NC-01290,2025-12-16,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01291,2025-12-17,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,2,60,0,120.00,48.00
+NC-01292,2025-12-17,Pune,West,Online store,Personal care,Aloe Body Lotion,8,299,5,2272.40,840.00
+NC-01293,2025-12-17,Delhi,North,Retail partner,Snacks,Roasted Makhana,48,120,0,5760.00,2592.00
+NC-01294,2025-12-17,Delhi,North,Marketplace,Personal care,Neem Face Wash,7,220,10,1386.00,539.00
+NC-01295,2025-12-18,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,20,168.00,93.00
+NC-01296,2025-12-18,Lucknow,North,Online store,Snacks,Masala Peanuts,10,70,0,700.00,310.00
+NC-01297,2025-12-18,Bengaluru,South,Online store,Beverages,Kokum Sherbet,4,75,0,300.00,120.00
+NC-01298,2025-12-18,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01299,2025-12-18,Mumbai,West,Marketplace,Snacks,Roasted Makhana,7,120,5,798.00,378.00
+NC-01300,2025-12-18,Mumbai,West,Marketplace,Snacks,Masala Peanuts,14,70,5,931.00,434.00
+NC-01301,2025-12-19,Mumbai,West,Retail partner,Beverages,Ginger Lemon Tea (pack),30,180,10,4860.00,2430.00
+NC-01302,2025-12-19,Lucknow,North,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01303,2025-12-19,Pune,West,Online store,Snacks,Millet Chips,9,90,10,729.00,405.00
+NC-01304,2025-12-19,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,25,330.00,154.00
+NC-01305,2025-12-19,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,45,60,10,2430.00,1080.00
+NC-01306,2025-12-19,Pune,West,Online store,Beverages,Kokum Sherbet,3,75,10,202.50,90.00
+NC-01307,2025-12-20,Kolkata,East,Online store,Beverages,Kokum Sherbet,2,75,0,150.00,60.00
+NC-01308,2025-12-20,Kolkata,East,Online store,Snacks,Roasted Makhana,8,120,0,960.00,432.00
+NC-01309,2025-12-20,Chennai,South,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-01310,2025-12-20,Bengaluru,South,Online store,Snacks,Masala Peanuts,10,70,0,700.00,310.00
+NC-01311,2025-12-20,Pune,West,Retail partner,Snacks,Millet Chips,36,90,5,3078.00,1620.00
+NC-01312,2025-12-20,Delhi,North,Marketplace,Beverages,Kokum Sherbet,4,75,25,225.00,120.00
+NC-01313,2025-12-20,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,6,220,25,990.00,462.00
+NC-01314,2025-12-21,Mumbai,West,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-01315,2025-12-21,Chennai,South,Marketplace,Personal care,Aloe Body Lotion,2,299,5,568.10,210.00
+NC-01316,2025-12-22,Pune,West,Online store,Beverages,Lemon Mint Cooler,3,60,0,180.00,72.00
+NC-01317,2025-12-22,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),5,180,15,765.00,405.00
+NC-01318,2025-12-22,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-01319,2025-12-22,Pune,West,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-01320,2025-12-23,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,72,299,10,19375.20,7560.00
+NC-01321,2025-12-23,Chennai,South,Retail partner,Personal care,Neem Face Wash,60,220,10,11880.00,4620.00
+NC-01322,2025-12-23,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,36,75,0,2700.00,1080.00
+NC-01323,2025-12-23,Delhi,North,Marketplace,Personal care,Neem Face Wash,5,220,10,990.00,385.00
+NC-01324,2025-12-23,Lucknow,North,Retail partner,Snacks,Millet Chips,36,90,0,3240.00,1620.00
+NC-01325,2025-12-23,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,45,220,5,9405.00,3465.00
+NC-01326,2025-12-23,Bhubaneswar,East,Retail partner,Snacks,Millet Chips,48,90,5,4104.00,2160.00
+NC-01327,2025-12-23,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,6,299,30,1255.80,630.00
+NC-01328,2025-12-23,Bengaluru,South,Online store,Snacks,Roasted Makhana,8,120,10,864.00,432.00
+NC-01329,2025-12-24,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),3,180,0,540.00,243.00
+NC-01330,2025-12-24,Chennai,South,Retail partner,Beverages,Kokum Sherbet,150,75,10,10125.00,4500.00
+NC-01331,2025-12-24,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,2,90,30,126.00,90.00
+NC-01332,2025-12-24,Mumbai,West,Online store,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-01333,2025-12-24,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,9,75,5,641.25,270.00
+NC-01334,2025-12-25,Delhi,North,Online store,Snacks,Masala Peanuts,3,70,15,178.50,93.00
+NC-01335,2025-12-25,Bengaluru,South,Online store,Snacks,Masala Peanuts,9,70,5,598.50,279.00
+NC-01336,2025-12-25,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,12,299,30,2511.60,1260.00
+NC-01337,2025-12-26,Delhi,North,Online store,Snacks,Roasted Makhana,4,120,0,480.00,216.00
+NC-01338,2025-12-26,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01339,2025-12-26,Bengaluru,South,Online store,Beverages,Kokum Sherbet,6,75,10,405.00,180.00
+NC-01340,2025-12-26,Chennai,South,Marketplace,Snacks,Roasted Makhana,2,120,30,168.00,108.00
+NC-01341,2025-12-26,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,96,299,0,28704.00,10080.00
+NC-01342,2025-12-27,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,5,60,30,210.00,120.00
+NC-01343,2025-12-27,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,4,220,30,616.00,308.00
+NC-01344,2025-12-27,Mumbai,West,Online store,Beverages,Kokum Sherbet,4,75,5,285.00,120.00
+NC-01345,2025-12-27,Delhi,North,Online store,Beverages,Kokum Sherbet,3,75,10,202.50,90.00
+NC-01346,2025-12-27,Mumbai,West,Online store,Beverages,Kokum Sherbet,2,75,10,135.00,60.00
+NC-01347,2025-12-27,Mumbai,West,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01348,2025-12-28,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,48,75,5,3420.00,1440.00
+NC-01349,2025-12-29,Mumbai,West,Marketplace,Snacks,Millet Chips,7,90,25,472.50,315.00
+NC-01350,2025-12-29,Pune,West,Marketplace,Personal care,Aloe Body Lotion,2,299,30,418.60,210.00
+NC-01351,2025-12-29,Pune,West,Online store,Snacks,Millet Chips,26,90,5,2223.00,1170.00
+NC-01352,2025-12-29,Chennai,South,Online store,Personal care,Aloe Body Lotion,11,299,0,3289.00,1155.00
+NC-01353,2025-12-29,Pune,West,Retail partner,Personal care,Aloe Body Lotion,288,299,5,81806.40,30240.00
+NC-01354,2025-12-30,Pune,West,Retail partner,Beverages,Kokum Sherbet,60,75,10,4050.00,1800.00
+NC-01355,2025-12-30,Mumbai,West,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01356,2025-12-30,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-01357,2025-12-30,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,20,224.00,124.00
+NC-01358,2025-12-30,Delhi,North,Marketplace,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01359,2025-12-30,Mumbai,West,Retail partner,Snacks,Millet Chips,24,90,5,2052.00,1080.00
+NC-01360,2025-12-31,Delhi,North,Marketplace,Snacks,Masala Peanuts,1,70,5,66.50,31.00
+NC-01361,2025-12-31,Delhi,North,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-01362,2025-12-31,Chennai,South,Marketplace,Snacks,Millet Chips,8,90,25,540.00,360.00
+NC-01363,2025-12-31,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,6,60,10,324.00,144.00
+NC-01364,2026-01-01,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,3,299,25,672.75,315.00
+NC-01365,2026-01-01,Mumbai,West,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-01366,2026-01-01,Kolkata,East,Online store,Snacks,Masala Peanuts,8,70,10,504.00,248.00
+NC-01367,2026-01-03,Chennai,South,Marketplace,Snacks,Roasted Makhana,10,120,25,900.00,540.00
+NC-01368,2026-01-03,Mumbai,West,Retail partner,Snacks,Roasted Makhana,72,120,0,8640.00,3888.00
+NC-01369,2026-01-03,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,5,75,10,337.50,150.00
+NC-01370,2026-01-04,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,30,168.00,108.00
+NC-01371,2026-01-04,Delhi,North,Marketplace,Snacks,Masala Peanuts,7,70,30,343.00,217.00
+NC-01372,2026-01-04,Delhi,North,Marketplace,Personal care,Neem Face Wash,3,220,25,495.00,231.00
+NC-01373,2026-01-04,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,2,299,10,538.20,210.00
+NC-01374,2026-01-04,Delhi,North,Online store,Snacks,Masala Peanuts,1,70,5,66.50,31.00
+NC-01375,2026-01-04,Mumbai,West,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01376,2026-01-04,Delhi,North,Marketplace,Beverages,Kokum Sherbet,1,75,30,52.50,30.00
+NC-01377,2026-01-05,Bhubaneswar,East,Online store,Personal care,Neem Face Wash,5,220,15,935.00,385.00
+NC-01378,2026-01-05,Lucknow,North,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01379,2026-01-05,Mumbai,West,Retail partner,Snacks,Millet Chips,30,90,5,2565.00,1350.00
+NC-01380,2026-01-05,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,150,60,5,8550.00,3600.00
+NC-01381,2026-01-06,Bengaluru,South,Online store,Beverages,Kokum Sherbet,1,75,5,71.25,30.00
+NC-01382,2026-01-06,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01383,2026-01-06,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,2,60,0,120.00,48.00
+NC-01384,2026-01-06,Pune,West,Online store,Snacks,Millet Chips,3,90,5,256.50,135.00
+NC-01385,2026-01-06,Pune,West,Marketplace,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-01386,2026-01-06,Bengaluru,South,Online store,Beverages,Kokum Sherbet,5,75,0,375.00,150.00
+NC-01387,2026-01-07,Pune,West,Online store,Snacks,Millet Chips,7,90,5,598.50,315.00
+NC-01388,2026-01-07,Bengaluru,South,Retail partner,Snacks,Millet Chips,22,90,10,1782.00,990.00
+NC-01389,2026-01-07,Pune,West,Marketplace,Beverages,Kokum Sherbet,2,75,15,127.50,60.00
+NC-01390,2026-01-07,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,15,561.00,231.00
+NC-01391,2026-01-08,Pune,West,Marketplace,Snacks,Roasted Makhana,3,120,20,288.00,162.00
+NC-01392,2026-01-08,Kolkata,East,Online store,Snacks,Millet Chips,3,90,5,256.50,135.00
+NC-01393,2026-01-08,Delhi,North,Online store,Personal care,Neem Face Wash,7,220,5,1463.00,539.00
+NC-01394,2026-01-09,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),8,180,15,1224.00,648.00
+NC-01395,2026-01-09,Chennai,South,Online store,Personal care,Aloe Body Lotion,11,299,15,2795.65,1155.00
+NC-01396,2026-01-09,Chennai,South,Marketplace,Personal care,Aloe Body Lotion,4,299,25,897.00,420.00
+NC-01397,2026-01-10,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,5,299,10,1345.50,525.00
+NC-01398,2026-01-10,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-01399,2026-01-10,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-01400,2026-01-10,Chennai,South,Marketplace,Snacks,Millet Chips,4,90,25,270.00,180.00
+NC-01401,2026-01-10,Delhi,North,Retail partner,Snacks,Masala Peanuts,36,70,5,2394.00,1116.00
+NC-01402,2026-01-10,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01403,2026-01-10,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-01404,2026-01-11,Chennai,South,Retail partner,Beverages,Kokum Sherbet,30,75,10,2025.00,900.00
+NC-01405,2026-01-11,Delhi,North,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-01406,2026-01-11,Chennai,South,Marketplace,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-01407,2026-01-12,Delhi,North,Retail partner,Snacks,Masala Peanuts,168,70,5,11172.00,5208.00
+NC-01408,2026-01-12,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01409,2026-01-12,Pune,West,Marketplace,Snacks,Masala Peanuts,16,70,5,1064.00,496.00
+NC-01410,2026-01-12,Lucknow,North,Marketplace,Snacks,Roasted Makhana,3,120,30,252.00,162.00
+NC-01411,2026-01-12,Lucknow,North,Online store,Beverages,Kokum Sherbet,1,75,0,75.00,30.00
+NC-01412,2026-01-13,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,2,299,30,418.60,210.00
+NC-01413,2026-01-13,Mumbai,West,Online store,Personal care,Neem Face Wash,7,220,15,1309.00,539.00
+NC-01414,2026-01-14,Bengaluru,South,Marketplace,Snacks,Millet Chips,8,90,20,576.00,360.00
+NC-01415,2026-01-14,Pune,West,Marketplace,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-01416,2026-01-14,Delhi,North,Retail partner,Snacks,Masala Peanuts,18,70,5,1197.00,558.00
+NC-01417,2026-01-14,Delhi,North,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01418,2026-01-15,Chennai,South,Marketplace,Snacks,Roasted Makhana,1,120,5,114.00,54.00
+NC-01419,2026-01-15,Delhi,North,Online store,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01420,2026-01-15,Chennai,South,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-01421,2026-01-15,Chennai,South,Online store,Snacks,Masala Peanuts,9,70,15,535.50,279.00
+NC-01422,2026-01-15,Kolkata,East,Online store,Beverages,Kokum Sherbet,7,75,5,498.75,210.00
+NC-01423,2026-01-15,Mumbai,West,Online store,Personal care,Neem Face Wash,5,220,0,1100.00,385.00
+NC-01424,2026-01-15,Bengaluru,South,Online store,Snacks,Roasted Makhana,6,120,10,648.00,324.00
+NC-01425,2026-01-15,Delhi,North,Online store,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-01426,2026-01-16,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),120,180,5,20520.00,9720.00
+NC-01427,2026-01-16,Bhubaneswar,East,Online store,Snacks,Masala Peanuts,8,70,0,560.00,248.00
+NC-01428,2026-01-17,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,7,75,10,472.50,210.00
+NC-01429,2026-01-17,Mumbai,West,Marketplace,Snacks,Roasted Makhana,5,120,25,450.00,270.00
+NC-01430,2026-01-17,Mumbai,West,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-01431,2026-01-17,Mumbai,West,Retail partner,Personal care,Neem Face Wash,48,220,0,10560.00,3696.00
+NC-01432,2026-01-17,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,12,60,0,720.00,288.00
+NC-01433,2026-01-17,Pune,West,Marketplace,Personal care,Neem Face Wash,3,220,30,462.00,231.00
+NC-01434,2026-01-17,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,6,120,20,576.00,324.00
+NC-01435,2026-01-17,Delhi,North,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-01436,2026-01-18,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,15,459.00,243.00
+NC-01437,2026-01-18,Delhi,North,Online store,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-01438,2026-01-18,Mumbai,West,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-01439,2026-01-18,Bengaluru,South,Online store,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01440,2026-01-18,Kolkata,East,Marketplace,Personal care,Neem Face Wash,2,220,30,308.00,154.00
+NC-01441,2026-01-18,Chennai,South,Online store,Beverages,Lemon Mint Cooler,1,60,5,57.00,24.00
+NC-01442,2026-01-19,Mumbai,West,Retail partner,Snacks,Roasted Makhana,36,120,0,4320.00,1944.00
+NC-01443,2026-01-19,Delhi,North,Retail partner,Snacks,Masala Peanuts,6,70,10,378.00,186.00
+NC-01444,2026-01-19,Mumbai,West,Retail partner,Snacks,Masala Peanuts,60,70,0,4200.00,1860.00
+NC-01445,2026-01-19,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,6,60,5,342.00,144.00
+NC-01446,2026-01-20,Lucknow,North,Marketplace,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-01447,2026-01-20,Bengaluru,South,Online store,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-01448,2026-01-20,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
+NC-01449,2026-01-20,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,22,299,5,6249.10,2310.00
+NC-01450,2026-01-20,Delhi,North,Marketplace,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-01451,2026-01-21,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,9,299,15,2287.35,945.00
+NC-01452,2026-01-21,Delhi,North,Online store,Personal care,Neem Face Wash,4,220,0,880.00,308.00
+NC-01453,2026-01-21,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,7,299,5,1988.35,735.00
+NC-01454,2026-01-21,Mumbai,West,Retail partner,Snacks,Millet Chips,72,90,5,6156.00,3240.00
+NC-01455,2026-01-21,Kolkata,East,Retail partner,Beverages,Lemon Mint Cooler,120,60,5,6840.00,2880.00
+NC-01456,2026-01-22,Mumbai,West,Online store,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01457,2026-01-22,Bengaluru,South,Online store,Personal care,Neem Face Wash,6,220,10,1188.00,462.00
+NC-01458,2026-01-22,Mumbai,West,Retail partner,Personal care,Neem Face Wash,36,220,10,7128.00,2772.00
+NC-01459,2026-01-22,Mumbai,West,Marketplace,Beverages,Kokum Sherbet,2,75,30,105.00,60.00
+NC-01460,2026-01-22,Bengaluru,South,Online store,Personal care,Neem Face Wash,5,220,0,1100.00,385.00
+NC-01461,2026-01-22,Mumbai,West,Online store,Snacks,Roasted Makhana,3,120,15,306.00,162.00
+NC-01462,2026-01-22,Lucknow,North,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-01463,2026-01-23,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,11,60,10,594.00,264.00
+NC-01464,2026-01-23,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-01465,2026-01-23,Bhubaneswar,East,Marketplace,Snacks,Masala Peanuts,4,70,30,196.00,124.00
+NC-01466,2026-01-23,Delhi,North,Marketplace,Snacks,Millet Chips,7,90,5,598.50,315.00
+NC-01467,2026-01-24,Chennai,South,Marketplace,Snacks,Millet Chips,12,90,15,918.00,540.00
+NC-01468,2026-01-24,Kolkata,East,Marketplace,Personal care,Neem Face Wash,7,220,5,1463.00,539.00
+NC-01469,2026-01-24,Mumbai,West,Online store,Personal care,Aloe Body Lotion,10,299,15,2541.50,1050.00
+NC-01470,2026-01-24,Mumbai,West,Online store,Personal care,Aloe Body Lotion,11,299,0,3289.00,1155.00
+NC-01471,2026-01-25,Mumbai,West,Retail partner,Beverages,Lemon Mint Cooler,12,60,10,648.00,288.00
+NC-01472,2026-01-25,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-01473,2026-01-25,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,13,60,10,702.00,312.00
+NC-01474,2026-01-25,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,9,299,20,2152.80,945.00
+NC-01475,2026-01-25,Bengaluru,South,Marketplace,Snacks,Millet Chips,6,90,5,513.00,270.00
+NC-01476,2026-01-25,Mumbai,West,Marketplace,Personal care,Neem Face Wash,1,220,20,176.00,77.00
+NC-01477,2026-01-25,Mumbai,West,Online store,Personal care,Aloe Body Lotion,5,299,15,1270.75,525.00
+NC-01478,2026-01-25,Lucknow,North,Retail partner,Snacks,Millet Chips,60,90,0,5400.00,2700.00
+NC-01479,2026-01-25,Bhubaneswar,East,Online store,Beverages,Ginger Lemon Tea (pack),7,180,15,1071.00,567.00
+NC-01480,2026-01-25,Pune,West,Online store,Beverages,Kokum Sherbet,8,75,0,600.00,240.00
+NC-01481,2026-01-25,Bengaluru,South,Online store,Snacks,Millet Chips,8,90,10,648.00,360.00
+NC-01482,2026-01-26,Bengaluru,South,Online store,Snacks,Roasted Makhana,14,120,5,1596.00,756.00
+NC-01483,2026-01-26,Kolkata,East,Marketplace,Snacks,Masala Peanuts,9,70,25,472.50,279.00
+NC-01484,2026-01-27,Delhi,North,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-01485,2026-01-27,Chennai,South,Marketplace,Snacks,Millet Chips,5,90,15,382.50,225.00
+NC-01486,2026-01-27,Chennai,South,Retail partner,Beverages,Kokum Sherbet,75,75,0,5625.00,2250.00
+NC-01487,2026-01-28,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,15,60,10,810.00,360.00
+NC-01488,2026-01-28,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-01489,2026-01-28,Kolkata,East,Online store,Beverages,Kokum Sherbet,4,75,10,270.00,120.00
+NC-01490,2026-01-28,Chennai,South,Online store,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-01491,2026-01-28,Kolkata,East,Marketplace,Snacks,Millet Chips,11,90,5,940.50,495.00
+NC-01492,2026-01-28,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,6,75,10,405.00,180.00
+NC-01493,2026-01-28,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01494,2026-01-28,Chennai,South,Marketplace,Snacks,Roasted Makhana,6,120,5,684.00,324.00
+NC-01495,2026-01-29,Mumbai,West,Online store,Snacks,Masala Peanuts,3,70,15,178.50,93.00
+NC-01496,2026-01-29,Kolkata,East,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01497,2026-01-29,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,120,75,5,8550.00,3600.00
+NC-01498,2026-01-29,Delhi,North,Marketplace,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01499,2026-01-29,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01500,2026-01-30,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,5,60,0,300.00,120.00
+NC-01501,2026-01-30,Chennai,South,Retail partner,Personal care,Aloe Body Lotion,60,299,5,17043.00,6300.00
+NC-01502,2026-01-30,Chennai,South,Marketplace,Beverages,Kokum Sherbet,1,75,15,63.75,30.00
+NC-01503,2026-01-30,Pune,West,Retail partner,Personal care,Neem Face Wash,24,220,0,5280.00,1848.00
+NC-01504,2026-01-31,Kolkata,East,Online store,Personal care,Aloe Body Lotion,2,299,15,508.30,210.00
+NC-01505,2026-01-31,Chennai,South,Online store,Personal care,Aloe Body Lotion,4,299,0,1196.00,420.00
+NC-01506,2026-01-31,Mumbai,West,Marketplace,Snacks,Roasted Makhana,4,120,20,384.00,216.00
+NC-01507,2026-01-31,Chennai,South,Retail partner,Snacks,Masala Peanuts,60,70,0,4200.00,1860.00
+NC-01508,2026-01-31,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01509,2026-02-01,Pune,West,Online store,Beverages,Kokum Sherbet,8,75,10,540.00,240.00
+NC-01510,2026-02-01,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,6,120,15,612.00,324.00
+NC-01511,2026-02-01,Lucknow,North,Retail partner,Snacks,Roasted Makhana,60,120,0,7200.00,3240.00
+NC-01512,2026-02-01,Chennai,South,Marketplace,Snacks,Millet Chips,4,90,10,324.00,180.00
+NC-01513,2026-02-01,Bengaluru,South,Online store,Snacks,Masala Peanuts,1,70,15,59.50,31.00
+NC-01514,2026-02-01,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,24,75,10,1620.00,720.00
+NC-01515,2026-02-01,Pune,West,Online store,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-01516,2026-02-01,Chennai,South,Marketplace,Snacks,Millet Chips,8,90,30,504.00,360.00
+NC-01517,2026-02-02,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-01518,2026-02-02,Chennai,South,Online store,Beverages,Kokum Sherbet,9,75,10,607.50,270.00
+NC-01519,2026-02-02,Delhi,North,Marketplace,Snacks,Masala Peanuts,4,70,20,224.00,124.00
+NC-01520,2026-02-02,Lucknow,North,Online store,Snacks,Millet Chips,2,90,5,171.00,90.00
+NC-01521,2026-02-02,Lucknow,North,Marketplace,Snacks,Masala Peanuts,3,70,25,157.50,93.00
+NC-01522,2026-02-03,Pune,West,Online store,Snacks,Roasted Makhana,1,120,0,120.00,54.00
+NC-01523,2026-02-04,Lucknow,North,Online store,Personal care,Aloe Body Lotion,7,299,10,1883.70,735.00
+NC-01524,2026-02-04,Chennai,South,Online store,Personal care,Aloe Body Lotion,6,299,10,1614.60,630.00
+NC-01525,2026-02-04,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,255,299,10,68620.50,26775.00
+NC-01526,2026-02-04,Chennai,South,Online store,Snacks,Millet Chips,8,90,5,684.00,360.00
+NC-01527,2026-02-04,Bhubaneswar,East,Retail partner,Snacks,Roasted Makhana,24,120,5,2736.00,1296.00
+NC-01528,2026-02-04,Mumbai,West,Online store,Personal care,Aloe Body Lotion,3,299,15,762.45,315.00
+NC-01529,2026-02-04,Mumbai,West,Retail partner,Snacks,Masala Peanuts,72,70,10,4536.00,2232.00
+NC-01530,2026-02-04,Pune,West,Marketplace,Snacks,Millet Chips,3,90,5,256.50,135.00
+NC-01531,2026-02-04,Bengaluru,South,Online store,Personal care,Neem Face Wash,2,220,0,440.00,154.00
+NC-01532,2026-02-04,Pune,West,Marketplace,Snacks,Masala Peanuts,3,70,25,157.50,93.00
+NC-01533,2026-02-05,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,15,153.00,90.00
+NC-01534,2026-02-05,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),24,180,5,4104.00,1944.00
+NC-01535,2026-02-05,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,9,120,10,972.00,486.00
+NC-01536,2026-02-05,Bengaluru,South,Retail partner,Beverages,Lemon Mint Cooler,150,60,0,9000.00,3600.00
+NC-01537,2026-02-05,Kolkata,East,Retail partner,Snacks,Millet Chips,48,90,10,3888.00,2160.00
+NC-01538,2026-02-06,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,10,202.50,90.00
+NC-01539,2026-02-06,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-01540,2026-02-06,Mumbai,West,Retail partner,Snacks,Masala Peanuts,48,70,5,3192.00,1488.00
+NC-01541,2026-02-06,Kolkata,East,Online store,Personal care,Neem Face Wash,3,220,0,660.00,231.00
+NC-01542,2026-02-06,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,45,60,0,2700.00,1080.00
+NC-01543,2026-02-06,Pune,West,Online store,Snacks,Millet Chips,2,90,0,180.00,90.00
+NC-01544,2026-02-06,Delhi,North,Retail partner,Snacks,Millet Chips,36,90,5,3078.00,1620.00
+NC-01545,2026-02-06,Lucknow,North,Marketplace,Snacks,Masala Peanuts,2,70,25,105.00,62.00
+NC-01546,2026-02-07,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,3,299,25,672.75,315.00
+NC-01547,2026-02-07,Chennai,South,Marketplace,Snacks,Roasted Makhana,5,120,25,450.00,270.00
+NC-01548,2026-02-07,Chennai,South,Online store,Snacks,Roasted Makhana,4,120,15,408.00,216.00
+NC-01549,2026-02-08,Kolkata,East,Online store,Beverages,Kokum Sherbet,4,75,0,300.00,120.00
+NC-01550,2026-02-08,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-01551,2026-02-08,Pune,West,Marketplace,Snacks,Millet Chips,2,90,20,144.00,90.00
+NC-01552,2026-02-08,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,25,90.00,48.00
+NC-01553,2026-02-09,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-01554,2026-02-09,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-01555,2026-02-09,Mumbai,West,Online store,Beverages,Lemon Mint Cooler,3,60,0,180.00,72.00
+NC-01556,2026-02-09,Delhi,North,Online store,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01557,2026-02-09,Delhi,North,Online store,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-01558,2026-02-10,Delhi,North,Marketplace,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01559,2026-02-10,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,4,120,25,360.00,216.00
+NC-01560,2026-02-10,Pune,West,Marketplace,Snacks,Millet Chips,3,90,20,216.00,135.00
+NC-01561,2026-02-10,Lucknow,North,Marketplace,Snacks,Roasted Makhana,12,120,20,1152.00,648.00
+NC-01562,2026-02-10,Bhubaneswar,East,Online store,Beverages,Kokum Sherbet,6,75,0,450.00,180.00
+NC-01563,2026-02-10,Pune,West,Marketplace,Snacks,Millet Chips,3,90,25,202.50,135.00
+NC-01564,2026-02-10,Bengaluru,South,Marketplace,Snacks,Roasted Makhana,2,120,5,228.00,108.00
+NC-01565,2026-02-11,Mumbai,West,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01566,2026-02-11,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,2,299,10,538.20,210.00
+NC-01567,2026-02-11,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-01568,2026-02-12,Bhubaneswar,East,Marketplace,Personal care,Aloe Body Lotion,5,299,20,1196.00,525.00
+NC-01569,2026-02-12,Mumbai,West,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01570,2026-02-12,Pune,West,Retail partner,Personal care,Aloe Body Lotion,18,299,5,5112.90,1890.00
+NC-01571,2026-02-13,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),8,180,20,1152.00,648.00
+NC-01572,2026-02-13,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),9,180,30,1134.00,729.00
+NC-01573,2026-02-13,Delhi,North,Retail partner,Snacks,Roasted Makhana,72,120,0,8640.00,3888.00
+NC-01574,2026-02-13,Bhubaneswar,East,Online store,Personal care,Aloe Body Lotion,1,299,10,269.10,105.00
+NC-01575,2026-02-13,Delhi,North,Online store,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-01576,2026-02-13,Mumbai,West,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-01577,2026-02-14,Lucknow,North,Marketplace,Beverages,Kokum Sherbet,3,75,30,157.50,90.00
+NC-01578,2026-02-14,Mumbai,West,Retail partner,Snacks,Masala Peanuts,72,70,10,4536.00,2232.00
+NC-01579,2026-02-15,Pune,West,Marketplace,Snacks,Masala Peanuts,4,70,25,210.00,124.00
+NC-01580,2026-02-15,Delhi,North,Marketplace,Snacks,Roasted Makhana,7,120,15,714.00,378.00
+NC-01581,2026-02-15,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,1,60,5,57.00,24.00
+NC-01582,2026-02-15,Delhi,North,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-01583,2026-02-16,Chennai,South,Retail partner,Snacks,Millet Chips,30,90,10,2430.00,1350.00
+NC-01584,2026-02-16,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,2,299,20,478.40,210.00
+NC-01585,2026-02-16,Kolkata,East,Online store,Snacks,Roasted Makhana,3,120,10,324.00,162.00
+NC-01586,2026-02-16,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,3,60,25,135.00,72.00
+NC-01587,2026-02-16,Bengaluru,South,Retail partner,Beverages,Kokum Sherbet,90,75,5,6412.50,2700.00
+NC-01588,2026-02-16,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,10,108.00,48.00
+NC-01589,2026-02-17,Bengaluru,South,Marketplace,Personal care,Aloe Body Lotion,2,299,25,448.50,210.00
+NC-01590,2026-02-17,Kolkata,East,Retail partner,Beverages,Ginger Lemon Tea (pack),108,180,0,19440.00,8748.00
+NC-01591,2026-02-17,Mumbai,West,Online store,Snacks,Masala Peanuts,4,70,10,252.00,124.00
+NC-01592,2026-02-17,Mumbai,West,Retail partner,Personal care,Aloe Body Lotion,12,299,10,3229.20,1260.00
+NC-01593,2026-02-18,Kolkata,East,Marketplace,Personal care,Neem Face Wash,5,220,20,880.00,385.00
+NC-01594,2026-02-18,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),10,180,10,1620.00,810.00
+NC-01595,2026-02-18,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,15,299,5,4260.75,1575.00
+NC-01596,2026-02-18,Lucknow,North,Online store,Snacks,Masala Peanuts,4,70,15,238.00,124.00
+NC-01597,2026-02-18,Pune,West,Marketplace,Personal care,Aloe Body Lotion,10,299,10,2691.00,1050.00
+NC-01598,2026-02-18,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-01599,2026-02-18,Bhubaneswar,East,Marketplace,Snacks,Roasted Makhana,1,120,30,84.00,54.00
+NC-01600,2026-02-18,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,4,75,15,255.00,120.00
+NC-01601,2026-02-19,Kolkata,East,Marketplace,Snacks,Roasted Makhana,7,120,30,588.00,378.00
+NC-01602,2026-02-19,Delhi,North,Marketplace,Beverages,Kokum Sherbet,3,75,10,202.50,90.00
+NC-01603,2026-02-19,Chennai,South,Online store,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-01604,2026-02-20,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,12,60,0,720.00,288.00
+NC-01605,2026-02-20,Chennai,South,Retail partner,Beverages,Kokum Sherbet,15,75,0,1125.00,450.00
+NC-01606,2026-02-20,Bengaluru,South,Marketplace,Personal care,Neem Face Wash,1,220,15,187.00,77.00
+NC-01607,2026-02-21,Kolkata,East,Online store,Personal care,Aloe Body Lotion,3,299,15,762.45,315.00
+NC-01608,2026-02-21,Kolkata,East,Retail partner,Beverages,Kokum Sherbet,24,75,10,1620.00,720.00
+NC-01609,2026-02-21,Kolkata,East,Online store,Snacks,Roasted Makhana,5,120,0,600.00,270.00
+NC-01610,2026-02-21,Bhubaneswar,East,Retail partner,Snacks,Masala Peanuts,72,70,0,5040.00,2232.00
+NC-01611,2026-02-21,Kolkata,East,Marketplace,Personal care,Aloe Body Lotion,9,299,30,1883.70,945.00
+NC-01612,2026-02-21,Lucknow,North,Marketplace,Personal care,Neem Face Wash,2,220,25,330.00,154.00
+NC-01613,2026-02-21,Delhi,North,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01614,2026-02-22,Pune,West,Online store,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-01615,2026-02-22,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,5,456.00,216.00
+NC-01616,2026-02-22,Lucknow,North,Online store,Snacks,Masala Peanuts,7,70,10,441.00,217.00
+NC-01617,2026-02-23,Mumbai,West,Marketplace,Snacks,Masala Peanuts,2,70,30,98.00,62.00
+NC-01618,2026-02-23,Pune,West,Marketplace,Snacks,Millet Chips,5,90,15,382.50,225.00
+NC-01619,2026-02-23,Chennai,South,Online store,Snacks,Millet Chips,8,90,5,684.00,360.00
+NC-01620,2026-02-23,Bengaluru,South,Retail partner,Snacks,Masala Peanuts,60,70,0,4200.00,1860.00
+NC-01621,2026-02-23,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-01622,2026-02-23,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,4,60,0,240.00,96.00
+NC-01623,2026-02-24,Chennai,South,Online store,Snacks,Roasted Makhana,11,120,15,1122.00,594.00
+NC-01624,2026-02-24,Kolkata,East,Marketplace,Snacks,Millet Chips,6,90,15,459.00,270.00
+NC-01625,2026-02-24,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,5,684.00,324.00
+NC-01626,2026-02-24,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,2,70,10,126.00,62.00
+NC-01627,2026-02-24,Lucknow,North,Retail partner,Snacks,Millet Chips,6,90,5,513.00,270.00
+NC-01628,2026-02-24,Lucknow,North,Retail partner,Personal care,Neem Face Wash,12,220,5,2508.00,924.00
+NC-01629,2026-02-24,Bengaluru,South,Retail partner,Snacks,Roasted Makhana,210,120,5,23940.00,11340.00
+NC-01630,2026-02-24,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,20,576.00,324.00
+NC-01631,2026-02-24,Bengaluru,South,Retail partner,Snacks,Millet Chips,150,90,0,13500.00,6750.00
+NC-01632,2026-02-24,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,5,60,30,210.00,120.00
+NC-01633,2026-02-25,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,20,720.00,405.00
+NC-01634,2026-02-25,Delhi,North,Retail partner,Personal care,Neem Face Wash,12,220,10,2376.00,924.00
+NC-01635,2026-02-25,Delhi,North,Online store,Snacks,Roasted Makhana,2,120,15,204.00,108.00
+NC-01636,2026-02-25,Delhi,North,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,20,576.00,324.00
+NC-01637,2026-02-25,Delhi,North,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01638,2026-02-26,Lucknow,North,Retail partner,Beverages,Ginger Lemon Tea (pack),30,180,5,5130.00,2430.00
+NC-01639,2026-02-26,Mumbai,West,Online store,Snacks,Millet Chips,7,90,5,598.50,315.00
+NC-01640,2026-02-26,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,30,336.00,216.00
+NC-01641,2026-02-26,Mumbai,West,Marketplace,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-01642,2026-02-27,Delhi,North,Marketplace,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01643,2026-02-27,Kolkata,East,Marketplace,Snacks,Roasted Makhana,8,120,10,864.00,432.00
+NC-01644,2026-02-27,Mumbai,West,Retail partner,Snacks,Millet Chips,6,90,10,486.00,270.00
+NC-01645,2026-02-27,Kolkata,East,Marketplace,Personal care,Neem Face Wash,4,220,25,660.00,308.00
+NC-01646,2026-02-27,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,5,199.50,93.00
+NC-01647,2026-02-28,Chennai,South,Marketplace,Snacks,Masala Peanuts,1,70,25,52.50,31.00
+NC-01648,2026-02-28,Bhubaneswar,East,Retail partner,Personal care,Aloe Body Lotion,24,299,0,7176.00,2520.00
+NC-01649,2026-02-28,Delhi,North,Marketplace,Snacks,Millet Chips,4,90,5,342.00,180.00
+NC-01650,2026-02-28,Mumbai,West,Online store,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-01651,2026-02-28,Mumbai,West,Marketplace,Snacks,Masala Peanuts,6,70,25,315.00,186.00
+NC-01652,2026-02-28,Chennai,South,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-01653,2026-03-01,Delhi,North,Online store,Beverages,Lemon Mint Cooler,3,60,5,171.00,72.00
+NC-01654,2026-03-01,Mumbai,West,Marketplace,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01655,2026-03-01,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,5,513.00,243.00
+NC-01656,2026-03-01,Kolkata,East,Online store,Beverages,Lemon Mint Cooler,8,60,0,480.00,192.00
+NC-01657,2026-03-01,Delhi,North,Online store,Personal care,Neem Face Wash,2,220,15,374.00,154.00
+NC-01658,2026-03-01,Mumbai,West,Retail partner,Personal care,Neem Face Wash,6,220,0,1320.00,462.00
+NC-01659,2026-03-01,Pune,West,Marketplace,Personal care,Aloe Body Lotion,5,299,25,1121.25,525.00
+NC-01660,2026-03-02,Delhi,North,Marketplace,Snacks,Roasted Makhana,3,120,25,270.00,162.00
+NC-01661,2026-03-02,Lucknow,North,Marketplace,Personal care,Neem Face Wash,7,220,5,1463.00,539.00
+NC-01662,2026-03-02,Bengaluru,South,Marketplace,Snacks,Masala Peanuts,6,70,30,294.00,186.00
+NC-01663,2026-03-02,Delhi,North,Marketplace,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-01664,2026-03-02,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-01665,2026-03-02,Mumbai,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,20,192.00,96.00
+NC-01666,2026-03-02,Mumbai,West,Marketplace,Personal care,Neem Face Wash,4,220,15,748.00,308.00
+NC-01667,2026-03-02,Mumbai,West,Marketplace,Personal care,Neem Face Wash,2,220,20,352.00,154.00
+NC-01668,2026-03-02,Delhi,North,Marketplace,Snacks,Roasted Makhana,3,120,30,252.00,162.00
+NC-01669,2026-03-03,Pune,West,Retail partner,Beverages,Ginger Lemon Tea (pack),18,180,10,2916.00,1458.00
+NC-01670,2026-03-03,Pune,West,Marketplace,Personal care,Aloe Body Lotion,4,299,25,897.00,420.00
+NC-01671,2026-03-04,Lucknow,North,Online store,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01672,2026-03-04,Mumbai,West,Online store,Personal care,Neem Face Wash,4,220,15,748.00,308.00
+NC-01673,2026-03-04,Delhi,North,Online store,Snacks,Millet Chips,5,90,0,450.00,225.00
+NC-01674,2026-03-05,Lucknow,North,Marketplace,Snacks,Millet Chips,5,90,5,427.50,225.00
+NC-01675,2026-03-05,Chennai,South,Retail partner,Snacks,Millet Chips,60,90,0,5400.00,2700.00
+NC-01676,2026-03-05,Lucknow,North,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01677,2026-03-05,Chennai,South,Retail partner,Snacks,Millet Chips,180,90,5,15390.00,8100.00
+NC-01678,2026-03-06,Delhi,North,Marketplace,Snacks,Masala Peanuts,3,70,10,189.00,93.00
+NC-01679,2026-03-07,Bengaluru,South,Online store,Beverages,Kokum Sherbet,2,75,15,127.50,60.00
+NC-01680,2026-03-07,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,2,60,10,108.00,48.00
+NC-01681,2026-03-07,Chennai,South,Retail partner,Snacks,Masala Peanuts,22,70,5,1463.00,682.00
+NC-01682,2026-03-07,Kolkata,East,Online store,Snacks,Roasted Makhana,3,120,5,342.00,162.00
+NC-01683,2026-03-07,Kolkata,East,Online store,Snacks,Roasted Makhana,4,120,10,432.00,216.00
+NC-01684,2026-03-07,Kolkata,East,Online store,Beverages,Ginger Lemon Tea (pack),1,180,0,180.00,81.00
+NC-01685,2026-03-07,Bengaluru,South,Online store,Snacks,Roasted Makhana,5,120,0,600.00,270.00
+NC-01686,2026-03-07,Kolkata,East,Online store,Personal care,Aloe Body Lotion,4,299,0,1196.00,420.00
+NC-01687,2026-03-07,Chennai,South,Marketplace,Personal care,Neem Face Wash,6,220,25,990.00,462.00
+NC-01688,2026-03-07,Mumbai,West,Retail partner,Snacks,Roasted Makhana,60,120,5,6840.00,3240.00
+NC-01689,2026-03-07,Mumbai,West,Online store,Personal care,Neem Face Wash,6,220,5,1254.00,462.00
+NC-01690,2026-03-08,Pune,West,Online store,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-01691,2026-03-08,Lucknow,North,Marketplace,Snacks,Masala Peanuts,3,70,25,157.50,93.00
+NC-01692,2026-03-08,Bhubaneswar,East,Marketplace,Snacks,Millet Chips,5,90,10,405.00,225.00
+NC-01693,2026-03-08,Mumbai,West,Online store,Personal care,Neem Face Wash,12,220,0,2640.00,924.00
+NC-01694,2026-03-08,Delhi,North,Online store,Snacks,Roasted Makhana,6,120,5,684.00,324.00
+NC-01695,2026-03-09,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,9,299,30,1883.70,945.00
+NC-01696,2026-03-09,Mumbai,West,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01697,2026-03-09,Kolkata,East,Marketplace,Beverages,Kokum Sherbet,2,75,25,112.50,60.00
+NC-01698,2026-03-09,Kolkata,East,Online store,Personal care,Aloe Body Lotion,5,299,0,1495.00,525.00
+NC-01699,2026-03-10,Bhubaneswar,East,Retail partner,Personal care,Neem Face Wash,36,220,5,7524.00,2772.00
+NC-01700,2026-03-10,Chennai,South,Online store,Personal care,Aloe Body Lotion,4,299,15,1016.60,420.00
+NC-01701,2026-03-10,Mumbai,West,Retail partner,Snacks,Roasted Makhana,216,120,10,23328.00,11664.00
+NC-01702,2026-03-10,Pune,West,Online store,Snacks,Millet Chips,7,90,15,535.50,315.00
+NC-01703,2026-03-10,Pune,West,Online store,Beverages,Lemon Mint Cooler,4,60,15,204.00,96.00
+NC-01704,2026-03-10,Bengaluru,South,Online store,Beverages,Lemon Mint Cooler,18,60,5,1026.00,432.00
+NC-01705,2026-03-11,Bengaluru,South,Retail partner,Personal care,Aloe Body Lotion,90,299,10,24219.00,9450.00
+NC-01706,2026-03-11,Chennai,South,Marketplace,Beverages,Lemon Mint Cooler,8,60,20,384.00,192.00
+NC-01707,2026-03-11,Chennai,South,Marketplace,Beverages,Kokum Sherbet,5,75,20,300.00,150.00
+NC-01708,2026-03-11,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,3,299,25,672.75,315.00
+NC-01709,2026-03-11,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,25,135.00,90.00
+NC-01710,2026-03-11,Pune,West,Online store,Personal care,Aloe Body Lotion,1,299,5,284.05,105.00
+NC-01711,2026-03-11,Delhi,North,Retail partner,Personal care,Neem Face Wash,6,220,5,1254.00,462.00
+NC-01712,2026-03-12,Bhubaneswar,East,Online store,Personal care,Aloe Body Lotion,7,299,15,1779.05,735.00
+NC-01713,2026-03-12,Chennai,South,Online store,Beverages,Ginger Lemon Tea (pack),2,180,0,360.00,162.00
+NC-01714,2026-03-12,Lucknow,North,Online store,Beverages,Kokum Sherbet,3,75,5,213.75,90.00
+NC-01715,2026-03-13,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,25,270.00,162.00
+NC-01716,2026-03-13,Lucknow,North,Online store,Beverages,Lemon Mint Cooler,2,60,5,114.00,48.00
+NC-01717,2026-03-13,Kolkata,East,Online store,Personal care,Neem Face Wash,2,220,5,418.00,154.00
+NC-01718,2026-03-13,Lucknow,North,Marketplace,Snacks,Millet Chips,9,90,15,688.50,405.00
+NC-01719,2026-03-13,Kolkata,East,Marketplace,Beverages,Lemon Mint Cooler,5,60,5,285.00,120.00
+NC-01720,2026-03-13,Pune,West,Retail partner,Beverages,Lemon Mint Cooler,48,60,5,2736.00,1152.00
+NC-01721,2026-03-14,Bengaluru,South,Retail partner,Personal care,Neem Face Wash,30,220,0,6600.00,2310.00
+NC-01722,2026-03-14,Mumbai,West,Online store,Beverages,Kokum Sherbet,2,75,5,142.50,60.00
+NC-01723,2026-03-14,Mumbai,West,Retail partner,Snacks,Masala Peanuts,24,70,5,1596.00,744.00
+NC-01724,2026-03-14,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,2,60,15,102.00,48.00
+NC-01725,2026-03-14,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,5,855.00,405.00
+NC-01726,2026-03-14,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,5,299,20,1196.00,525.00
+NC-01727,2026-03-15,Bengaluru,South,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01728,2026-03-15,Pune,West,Marketplace,Snacks,Masala Peanuts,2,70,30,98.00,62.00
+NC-01729,2026-03-15,Chennai,South,Marketplace,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
+NC-01730,2026-03-15,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,2,299,10,538.20,210.00
+NC-01731,2026-03-15,Mumbai,West,Marketplace,Snacks,Millet Chips,3,90,30,189.00,135.00
+NC-01732,2026-03-16,Delhi,North,Online store,Snacks,Millet Chips,3,90,15,229.50,135.00
+NC-01733,2026-03-16,Delhi,North,Marketplace,Personal care,Aloe Body Lotion,2,299,25,448.50,210.00
+NC-01734,2026-03-16,Bengaluru,South,Online store,Personal care,Neem Face Wash,1,220,10,198.00,77.00
+NC-01735,2026-03-16,Mumbai,West,Marketplace,Snacks,Roasted Makhana,2,120,25,180.00,108.00
+NC-01736,2026-03-16,Bhubaneswar,East,Marketplace,Beverages,Lemon Mint Cooler,1,60,25,45.00,24.00
+NC-01737,2026-03-16,Delhi,North,Retail partner,Beverages,Ginger Lemon Tea (pack),108,180,5,18468.00,8748.00
+NC-01738,2026-03-16,Pune,West,Online store,Beverages,Lemon Mint Cooler,1,60,10,54.00,24.00
+NC-01739,2026-03-17,Delhi,North,Retail partner,Snacks,Millet Chips,60,90,0,5400.00,2700.00
+NC-01740,2026-03-17,Pune,West,Marketplace,Beverages,Kokum Sherbet,2,75,20,120.00,60.00
+NC-01741,2026-03-17,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,8,60,20,384.00,192.00
+NC-01742,2026-03-18,Chennai,South,Online store,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01743,2026-03-18,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,10,324.00,162.00
+NC-01744,2026-03-19,Delhi,North,Online store,Beverages,Ginger Lemon Tea (pack),3,180,0,540.00,243.00
+NC-01745,2026-03-19,Delhi,North,Retail partner,Beverages,Lemon Mint Cooler,36,60,0,2160.00,864.00
+NC-01746,2026-03-19,Lucknow,North,Retail partner,Beverages,Ginger Lemon Tea (pack),12,180,5,2052.00,972.00
+NC-01747,2026-03-19,Lucknow,North,Retail partner,Beverages,Lemon Mint Cooler,144,60,5,8208.00,3456.00
+NC-01748,2026-03-20,Delhi,North,Marketplace,Personal care,Neem Face Wash,4,220,10,792.00,308.00
+NC-01749,2026-03-20,Bhubaneswar,East,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,20,432.00,243.00
+NC-01750,2026-03-20,Lucknow,North,Marketplace,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01751,2026-03-20,Mumbai,West,Marketplace,Snacks,Roasted Makhana,2,120,30,168.00,108.00
+NC-01752,2026-03-20,Pune,West,Marketplace,Snacks,Roasted Makhana,4,120,30,336.00,216.00
+NC-01753,2026-03-21,Mumbai,West,Retail partner,Beverages,Kokum Sherbet,36,75,0,2700.00,1080.00
+NC-01754,2026-03-21,Chennai,South,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,10,810.00,405.00
+NC-01755,2026-03-21,Bengaluru,South,Online store,Snacks,Masala Peanuts,5,70,15,297.50,155.00
+NC-01756,2026-03-21,Bhubaneswar,East,Marketplace,Personal care,Neem Face Wash,3,220,10,594.00,231.00
+NC-01757,2026-03-21,Chennai,South,Retail partner,Personal care,Neem Face Wash,30,220,10,5940.00,2310.00
+NC-01758,2026-03-21,Pune,West,Online store,Personal care,Aloe Body Lotion,22,299,0,6578.00,2310.00
+NC-01759,2026-03-21,Pune,West,Marketplace,Beverages,Lemon Mint Cooler,4,60,25,180.00,96.00
+NC-01760,2026-03-21,Mumbai,West,Marketplace,Snacks,Millet Chips,6,90,30,378.00,270.00
+NC-01761,2026-03-22,Pune,West,Marketplace,Snacks,Masala Peanuts,2,70,25,105.00,62.00
+NC-01762,2026-03-22,Kolkata,East,Marketplace,Personal care,Neem Face Wash,1,220,5,209.00,77.00
+NC-01763,2026-03-22,Lucknow,North,Marketplace,Personal care,Aloe Body Lotion,3,299,20,717.60,315.00
+NC-01764,2026-03-22,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,10,648.00,324.00
+NC-01765,2026-03-23,Pune,West,Marketplace,Personal care,Aloe Body Lotion,3,299,30,627.90,315.00
+NC-01766,2026-03-23,Kolkata,East,Marketplace,Snacks,Masala Peanuts,6,70,30,294.00,186.00
+NC-01767,2026-03-23,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),2,180,30,252.00,162.00
+NC-01768,2026-03-23,Bhubaneswar,East,Retail partner,Beverages,Kokum Sherbet,12,75,5,855.00,360.00
+NC-01769,2026-03-24,Chennai,South,Online store,Personal care,Aloe Body Lotion,6,299,15,1524.90,630.00
+NC-01770,2026-03-24,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),6,180,10,972.00,486.00
+NC-01771,2026-03-24,Bengaluru,South,Marketplace,Beverages,Kokum Sherbet,4,75,25,225.00,120.00
+NC-01772,2026-03-25,Mumbai,West,Marketplace,Snacks,Masala Peanuts,5,70,30,245.00,155.00
+NC-01773,2026-03-25,Chennai,South,Marketplace,Snacks,Roasted Makhana,9,120,20,864.00,486.00
+NC-01774,2026-03-25,Chennai,South,Retail partner,Beverages,Ginger Lemon Tea (pack),45,180,10,7290.00,3645.00
+NC-01775,2026-03-25,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,5,855.00,405.00
+NC-01776,2026-03-25,Kolkata,East,Marketplace,Snacks,Roasted Makhana,6,120,5,684.00,324.00
+NC-01777,2026-03-25,Lucknow,North,Retail partner,Beverages,Lemon Mint Cooler,12,60,10,648.00,288.00
+NC-01778,2026-03-26,Mumbai,West,Marketplace,Personal care,Neem Face Wash,4,220,15,748.00,308.00
+NC-01779,2026-03-26,Bengaluru,South,Marketplace,Beverages,Lemon Mint Cooler,4,60,20,192.00,96.00
+NC-01780,2026-03-26,Bhubaneswar,East,Online store,Beverages,Lemon Mint Cooler,5,60,15,255.00,120.00
+NC-01781,2026-03-26,Delhi,North,Online store,Snacks,Roasted Makhana,8,120,5,912.00,432.00
+NC-01782,2026-03-27,Bhubaneswar,East,Online store,Snacks,Roasted Makhana,8,120,0,960.00,432.00
+NC-01783,2026-03-27,Mumbai,West,Marketplace,Snacks,Millet Chips,4,90,15,306.00,180.00
+NC-01784,2026-03-27,Lucknow,North,Marketplace,Beverages,Ginger Lemon Tea (pack),3,180,30,378.00,243.00
+NC-01785,2026-03-28,Bengaluru,South,Marketplace,Snacks,Millet Chips,5,90,15,382.50,225.00
+NC-01786,2026-03-28,Kolkata,East,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01787,2026-03-28,Bengaluru,South,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,25,540.00,324.00
+NC-01788,2026-03-28,Mumbai,West,Marketplace,Beverages,Ginger Lemon Tea (pack),5,180,30,630.00,405.00
+NC-01789,2026-03-28,Kolkata,East,Online store,Personal care,Neem Face Wash,2,220,10,396.00,154.00
+NC-01790,2026-03-28,Mumbai,West,Marketplace,Personal care,Aloe Body Lotion,3,299,10,807.30,315.00
+NC-01791,2026-03-29,Delhi,North,Marketplace,Snacks,Millet Chips,2,90,10,162.00,90.00
+NC-01792,2026-03-29,Lucknow,North,Marketplace,Snacks,Masala Peanuts,3,70,30,147.00,93.00
+NC-01793,2026-03-29,Kolkata,East,Marketplace,Snacks,Roasted Makhana,1,120,30,84.00,54.00
+NC-01794,2026-03-29,Pune,West,Marketplace,Beverages,Ginger Lemon Tea (pack),1,180,20,144.00,81.00
+NC-01795,2026-03-29,Mumbai,West,Online store,Snacks,Roasted Makhana,1,120,10,108.00,54.00
+NC-01796,2026-03-30,Chennai,South,Retail partner,Beverages,Lemon Mint Cooler,30,60,5,1710.00,720.00
+NC-01797,2026-03-30,Pune,West,Online store,Beverages,Ginger Lemon Tea (pack),11,180,10,1782.00,891.00
+NC-01798,2026-03-30,Kolkata,East,Marketplace,Beverages,Ginger Lemon Tea (pack),4,180,20,576.00,324.00
+NC-01799,2026-03-30,Pune,West,Marketplace,Beverages,Kokum Sherbet,3,75,25,168.75,90.00
+NC-01800,2026-03-31,Mumbai,West,Online store,Personal care,Aloe Body Lotion,4,299,10,1076.40,420.00
